@@ -4,7 +4,7 @@ FPF — Anatoly Levenchuk, with AI-assisted development and review. Original con
 
 Copyright (c) Anatoly Levenchuk, with AI-assisted development and review. This author's original publications are licensed under CC BY 4.0, retaining third-party terms. Applied descriptions in MethodPack are adapted for local use and translated from the preserved Russian descriptions into English in 7.0.5; general FPF methods are used directly. In 7.0.6, descriptions are reconciled with pinned author sources; the preserved Russian and English editions remain lineage evidence. See [source reconciliation](SOURCE_RECONCILIATION.md).
 
-Independent texts by Albert (Instantiatio), created with AI assistance, and their adaptations do not automatically receive EWR S3S4's MIT or FPF's CC BY license. No new general license is assigned to these texts. Individual publication permissions apply only to the selected editions and contents; this distribution creates no new blanket permission for external distribution.
+Independent texts by Albert (Instantiatio), created with AI assistance, and their adaptations do not automatically receive EWR S34's MIT or FPF's CC BY license. No new general license is assigned to these texts. Individual publication permissions apply only to the selected editions and contents; this distribution creates no new blanket permission for external distribution.
 
 ISEC and SPSEC retain seedOnly, the owner's accepted personal use, and verification limits. Full independent qualification and industrial suitability are unestablished; no actual product effect is claimed for SPSEC. Inclusion does not raise quality. CDP retains Guide status; registration does not establish audience understanding, savings, business effect, full WCAG/PDF-UA compliance, or general production suitability.
 
@@ -49,7 +49,7 @@ Information about specific sources, original and used texts with SHA-256 is in [
 ## ISDLC
 
 **Author:** Albert (Instantiatio), AI-assisted. **Edition:** `0.5.0`.
-[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/ISDLC.md). Terms: No general license is assigned to the independent authored text; EWR S3S4 MIT and FPF CC BY do not automatically apply to it.
+[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/ISDLC.md). Terms: No general license is assigned to the independent authored text; EWR S34 MIT and FPF CC BY do not automatically apply to it.
 **Status:** Guide; a text edition does not establish quality or admission.
 
 <a id="source-exd"></a>
@@ -105,39 +105,40 @@ Information about specific sources, original and used texts with SHA-256 is in [
 ## WEP
 
 **Author:** Albert (Instantiatio), AI-assisted. **Edition:** `0.2.0`.
-[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/WEP.md). Terms: No general license is assigned to the independent authored text; EWR S3S4 MIT and FPF CC BY do not automatically apply to it.
+[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/WEP.md). Terms: No general license is assigned to the independent authored text; EWR S34 MIT and FPF CC BY do not automatically apply to it.
 **Status:** Guide; a text edition does not establish quality or admission.
 
 <a id="source-vid"></a>
 ## VID
 
 **Author:** Albert (Instantiatio), AI-assisted. **Edition:** `0.4.0`.
-[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/VID.md). Terms: No general license is assigned to the independent authored text; EWR S3S4 MIT and FPF CC BY do not automatically apply to it.
+[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/VID.md). Terms: No general license is assigned to the independent authored text; EWR S34 MIT and FPF CC BY do not automatically apply to it.
 **Status:** Guide; a text edition does not establish quality or admission.
 
 <a id="source-isec"></a>
 ## ISEC
 
 **Author:** Albert (Instantiatio), AI-assisted. **Edition:** `0.12`.
-[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/ISEC.md). Terms: No general license is assigned to the independent authored text; EWR S3S4 MIT and FPF CC BY do not automatically apply to it.
+[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/ISEC.md). Terms: No general license is assigned to the independent authored text; EWR S34 MIT and FPF CC BY do not automatically apply to it.
 **Status:** seedOnly
 
 <a id="source-spsec"></a>
 ## SPSEC
 
 **Author:** Albert (Instantiatio), AI-assisted. **Edition:** `0.2`.
-[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/SPSEC.md). Terms: No general license is assigned to the independent authored text; EWR S3S4 MIT and FPF CC BY do not automatically apply to it.
+[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/SPSEC.md). Terms: No general license is assigned to the independent authored text; EWR S34 MIT and FPF CC BY do not automatically apply to it.
 **Status:** seedOnly
 
 <a id="source-cdp"></a>
 ## CDP
 
 **Author:** Albert (Instantiatio), AI-assisted. **Edition:** `0.1.2`.
-[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/CDP.md). Terms: No general license is assigned to the independent authored text; EWR S3S4 MIT and FPF CC BY do not automatically apply to it.
+[Exact source](https://github.com/instantiatio/dpf-lab/blob/cfc69565a6e5647297b225a99728273332a29c3c/DPFs/CDP.md). Terms: No general license is assigned to the independent authored text; EWR S34 MIT and FPF CC BY do not automatically apply to it.
 **Status:** Guide; a text edition does not establish quality or admission.
 
 <a id="source-iewr"></a>
 <a id="source-ewr-s3s4"></a>
-## Local EWR S3S4 methods
+<a id="source-ewr-s34"></a>
+## Local EWR S34 methods
 
 IE-M003 and IE-M004 — Instantiatio EWR contributors: local storage, checking, and activation conventions. General methodology is taken directly from the identified FPF. Terms for the code and the environment's own parts are in [LICENSE](../LICENSE).

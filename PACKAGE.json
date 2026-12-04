@@ -1,9 +1,9 @@
 {
-  "id": "EWR-S3S4",
-  "name": "EWR S3S4",
-  "version": "8.0.5",
+  "id": "EWR-S34",
+  "name": "EWR S34",
+  "version": "8.0.6",
   "research_stage": "Eternal Alpha",
-  "display_name": "EWR S3S4 8.0.5 Eternal Alpha",
+  "display_name": "EWR S34 8.0.6 Eternal Alpha",
   "status": "release_candidate",
   "public_release": false,
   "publication_authorized": false,
@@ -18,21 +18,22 @@
   "FPF": "external-sources/fpf/SOURCE.json",
   "methodpack_control": "tools/methodpack.py",
   "inventory": "INSTALLATION.json",
-  "change_scope": "Verify useful links in a new engram before reporting the save.",
+  "change_scope": "Update the FPF source, structural index and current method routes.",
   "project_application_history": "empty",
   "DMG": "Dynamic Method Generation is an internal mechanism/function, not the product name",
   "repository": {
     "type": "git",
-    "url": "https://github.com/instantiatio/ewr-s3s4",
-    "releases_url": "https://github.com/instantiatio/ewr-s3s4/releases",
-    "role": "Repository for EWR S3S4 source and release assets."
+    "url": "https://github.com/instantiatio/ewr-s34",
+    "releases_url": "https://github.com/instantiatio/ewr-s34/releases",
+    "role": "Repository for EWR S34 source and release assets."
   },
   "source_edition": {
-    "kind": "local_snapshot",
-    "version": "8.0.4",
-    "archive_name": "EWR-S3S4-8.0.4-Eternal-Alpha.zip",
-    "archive_sha256": "84d075238afc596573553a1a670b7a7b31bcc0d3ab1ac8bc59330d5418acefa0",
-    "role": "Exact clean 8.0.4 archive used to prepare this distribution."
+    "kind": "published_archive",
+    "version": "8.0.5",
+    "archive_name": "EWR-S3S4-8.0.5-Eternal-Alpha.zip",
+    "archive_sha256": "834b89404bf361f8dcc9c25b16c028b1df7ea4447841fd71549dce93fd664b63",
+    "repository_commit": "696ff1eb79b378b08e298332b1b47f7901c6274c",
+    "role": "Published clean distribution used as the immediate source for this edition."
   },
   "portability_assessment": "docs/PORTABILITY.md",
   "methodpack_update_method": "IE-M003@v1.9",
@@ -43,10 +44,10 @@
   "dependency_policy": {
     "FPF_edition_update": "Prepared coherent original+index with provenance/terms and sufficient verification; see docs/FPF_INDEX.md",
     "local_FPF_index_generation": "Supplied Python tool for preparation/maintenance; not daily runtime requirement",
-    "daily_EWR_S3S4_and_MP": "No mandatory Python; sufficient actual ADE capabilities required; reuse suitable supplied helper",
+    "daily_EWR_S34_and_MP": "No mandatory Python; sufficient actual ADE capabilities required; reuse suitable supplied helper",
     "Memebase_index": "Optional Python 3.11+ standard-library helper; ADE file operations remain sufficient for DEC."
   },
-  "distribution_root": "EWR-S3S4-8.0.5-Eternal-Alpha",
+  "distribution_root": "EWR-S34-8.0.6-Eternal-Alpha",
   "release": {
     "visibility": "private",
     "published": false,
@@ -61,7 +62,7 @@
     "exceptions": "Immutable historical materials, external originals, license texts, user data"
   },
   "source_reconciliation": "docs/SOURCE_RECONCILIATION.md",
-  "release_line": "ewr-s3s4",
+  "release_line": "ewr-s34",
   "lineage": {
     "predecessor_name": "iEWR",
     "repository": {
@@ -89,7 +90,7 @@
       "version": "7.0.9",
       "archive_name": "iEWR-7.0.9-S3S4-working-before-rename.zip",
       "archive_sha256": "6bf2c55cf0a53621dfe63e14bd163e69a7a783a255cc3a9761924f01ff8ad31a",
-      "role": "Exact local environment source files immediately before the EWR S3S4 rename. Project data and activation runtime are excluded; no Git commit correspondence is claimed."
+      "role": "Exact local environment source files immediately before the November 2026 rename. Project data and activation runtime are excluded; no Git commit correspondence is claimed."
     },
     "pre_mp_cleanup_source_edition": {
       "kind": "local_snapshot",
@@ -123,7 +124,7 @@
       "tag": "8.0.1",
       "commit": "f84df2594d9b6dc2368a274446888b05ddd2a6ac",
       "sha256": "8335688b05a4433c05962d89e316f8b97f99d219935fcc1dac3bcc5e26543d3a",
-      "url": "https://github.com/instantiatio/ewr-s3s4/releases/tag/8.0.1"
+      "url": "https://github.com/instantiatio/ewr-s34/releases/tag/8.0.1"
     },
     "basis_of_8_0_4": {
       "kind": "local_snapshot",
@@ -132,11 +133,18 @@
       "archive_sha256": "b8a323b1767bfb21172ee31e19a36c8bc14675b4f1fa8b1fcbfbc29b03795d20",
       "repository_commit": "4cd345aa431e6c56835fb49556554bc37a4b09da",
       "role": "Exact published clean 8.0.2 distribution used as the basis for 8.0.4."
+    },
+    "basis_of_8_0_5": {
+      "kind": "local_snapshot",
+      "version": "8.0.4",
+      "archive_name": "EWR-S3S4-8.0.4-Eternal-Alpha.zip",
+      "archive_sha256": "84d075238afc596573553a1a670b7a7b31bcc0d3ab1ac8bc59330d5418acefa0",
+      "role": "Exact clean 8.0.4 archive used to prepare this distribution."
     }
   },
   "versioning": {
     "major": "The first numeric component denotes an architectural change.",
-    "decision": "Human selected 8.0.0 for the current EWR S3S4 architecture; no minor/patch policy is inferred."
+    "decision": "Human selected 8.0.0 for the current architecture; no minor/patch policy is inferred."
   },
   "architecture_milestone": {
     "version": "8.0.0",

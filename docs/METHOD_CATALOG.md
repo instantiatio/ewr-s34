@@ -4,8 +4,8 @@ The distribution contains 37 applied methods. Name an ID in chat: “Apply TEXT-
 
 | Method | Purpose | Sources |
 |---|---|---|
-| [IE-M003](../methods/METHOD_PACK.md#ie-m003-v1-9) | Reconcile the current book, index, and preserved editions | EWR S3S4 |
-| [IE-M004](../methods/METHOD_PACK.md#ie-m004-v1-9) | Activate a verified environment edition in an installed project | EWR S3S4 |
+| [IE-M003](../methods/METHOD_PACK.md#ie-m003-v1-9) | Reconcile the current book, index, and preserved editions | EWR S34 |
+| [IE-M004](../methods/METHOD_PACK.md#ie-m004-v1-9) | Activate a verified environment edition in an installed project | EWR S34 |
 | [KCA-01](../methods/METHOD_PACK.md#kca-01-v1-5) | Organize materials and exact reading of an edition | KCAE |
 | [KCA-02](../methods/METHOD_PACK.md#kca-02-v1-7) | Obtain a useful contribution through available corpus routes | KCAE |
 | [KCA-03](../methods/METHOD_PACK.md#kca-03-v1-5) | Deliver sufficient reading in the actual execution environment | KCAE |

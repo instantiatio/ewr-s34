@@ -1,6 +1,12 @@
-# EWR S3S4 8.0.5 Eternal Alpha
+# EWR S34 8.0.6 Eternal Alpha
 
-See [README](README.md) for the purpose of EWR S3S4, S3/S4 participation and optional external memory.
+See [README](README.md) for the purpose of EWR S34, S3/S4 participation and optional external memory.
+
+## 8.0.6 — Environment name and FPF update
+
+EWR S3S4 is now **EWR S34**. S34 denotes the combined S3 and S4 mode. The repository is [instantiatio/ewr-s34](https://github.com/instantiatio/ewr-s34).
+
+The distribution includes the FPF Core at `86d0ecef4dd67d3a92fc560b358f856908f72501`, the matching author guidance and terms, and a regenerated structural index. Architecture, task and MethodPack routes now resolve against that edition. [Verification scope](STATUS.md)
 
 ## 8.0.5 — Verify useful links before confirming a save
 

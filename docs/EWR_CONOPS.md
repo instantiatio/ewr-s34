@@ -1,9 +1,11 @@
-# EWR S3S4 Concept of Operations
+# EWR S34 Concept of Operations
+
+<a id="ewr-s3s4-concept-of-operations"></a>
 
 | Document information | Value |
 |---|---|
 | Basis | [Source edition and provenance](../PACKAGE.json) |
-| Document edition | EWR S3S4 8.0.5 Eternal Alpha, 27.11.2026 |
+| Document edition | EWR S34 8.0.6 Eternal Alpha, 04.12.2026 |
 | Status | Research concept. See [STATUS.md](../STATUS.md) for this edition’s verification scope. |
 | Related descriptions | [Architecture](../ARCHITECTURE.json), [file inventory](../INSTALLATION.json), [source build status and limits](../STATUS.md) |
 
@@ -11,17 +13,17 @@ This edition describes expected behavior. [STATUS.md](../STATUS.md) identifies t
 
 ---
 
-EWR S3S4 helps a person and AI obtain a fit engineering result and organize the necessary work at reasonable total cost. The person sets intent, result value, and delegation limits. AI recovers context, determines the required contribution, selects or develops a method, performs authorized work using the agent environment's means, and checks the result for its use.
+EWR S34 helps a person and AI obtain a fit engineering result and organize the necessary work at reasonable total cost. The person sets intent, result value, and delegation limits. AI recovers context, determines the required contribution, selects or develops a method, performs authorized work using the agent environment's means, and checks the result for its use.
 
-English is the primary language of EWR S3S4's own internal methodological, architectural, normative, and operational materials. The user chooses the language of interaction; the task and recipient requirements determine the language of project artifacts. This policy does not require an LLM to reason in English.
+English is the primary language of EWR S34's own internal methodological, architectural, normative, and operational materials. The user chooses the language of interaction; the task and recipient requirements determine the language of project artifacts. This policy does not require an LLM to reason in English.
 
 ## User and use situations
 
-The main EWR S3S4 user is a person with an intention and domain competence, able to assess the result's value and fitness. This may be an entrepreneur, engineer, researcher, or manager working alone or in an organization. Some required work may lie outside their execution specialization. The environment helps determine the necessary contributions, find ways to obtain them, and organize authorized execution.
+The main EWR S34 user is a person with an intention and domain competence, able to assess the result's value and fitness. This may be an entrepreneur, engineer, researcher, or manager working alone or in an organization. Some required work may lie outside their execution specialization. The environment helps determine the necessary contributions, find ways to obtain them, and organize authorized execution.
 
 Typical situations are creating a new system, changing an existing one, and research that must first establish what change is needed. Creating a system involves clarifying its use, required result, and necessary contributions. An existing system reuses fit decisions, code, and evidence. In research, grounds that distinguish options and prepare a human choice can be a sufficient result. A new task does not require traversing a full development cycle or reconstructing the entire system from scratch.
 
-The expected value of EWR S3S4 is a shorter path from intent to a fit result while preserving engineering responsibility. Goals and undelegated tradeoffs remain with the person. Work is bounded by available competence, sources, means, and mandate. A necessary external or specialist contribution cannot be replaced by a capability description.
+The expected value of EWR S34 is a shorter path from intent to a fit result while preserving engineering responsibility. Goals and undelegated tradeoffs remain with the person. Work is bounded by available competence, sources, means, and mandate. A necessary external or specialist contribution cannot be replaced by a capability description.
 
 ## System formation and work organization
 
@@ -33,17 +35,17 @@ For the next significant decision, the agent connects the assignment to system u
 
 If an unknown can change an action's admissibility or result, either obtain information that distinguishes the possible situations, choose an action or conditional plan that is admissible and fit for the assigned result in every still-possible situation consistent with available information, or withhold the dependent part. A detailed model is needed only when it helps such a decision. Work finishes when the result is sufficient for the assigned use and significant effects are accounted for.
 
-For a domain system, EWR S3S4 forms part of the supporting engineering team.
+For a domain system, EWR S34 forms part of the supporting engineering team.
 
-**Recursive System Formation** is the application of System Formation to EWR S3S4 itself during Human-assigned self-development. It identifies what contribution EWR S3S4 needs in its current state. Evidence from checking the resulting change informs subsequent work, including further changes to EWR S3S4.
+**Recursive System Formation** is the application of System Formation to EWR S34 itself during Human-assigned self-development. It identifies what contribution EWR S34 needs in its current state. Evidence from checking the resulting change informs subsequent work, including further changes to EWR S34.
 
 In both cases, results and feedback determine further work. A universal operation sequence and a separate software engine are not mandatory for this.
 
 ## Methodological basis and applied repertoire
 
-**FPF is the methodological basis of EWR S3S4.** The exact original contains general concepts, distinctions, principles, and methods. If its content is sufficient for the task, the agent applies it directly, preserving significant conditions and dependencies.
+**FPF is the methodological basis of EWR S34.** The exact original contains general concepts, distinctions, principles, and methods. If its content is sufficient for the task, the agent applies it directly, preserving significant conditions and dependencies.
 
-**MethodPack (MP) is the applied repertoire.** It contains domain methods, local operations supporting EWR S3S4, necessary adaptations, and accumulated experience. An MP method can be the primary working method for a specific task. An addition to the repertoire explains what it adds to the available basis and why the result's recipient needs it.
+**MethodPack (MP) is the applied repertoire.** It contains domain methods, local operations supporting EWR S34, necessary adaptations, and accumulated experience. An MP method can be the primary working method for a specific task. An addition to the repertoire explains what it adds to the available basis and why the result's recipient needs it.
 
 **Dynamic Method Generation (DMG)** finds, reuses, adapts, or develops a sufficient method for the current task. Sources include FPF, professional knowledge, authorized domain materials, and experience. A one-off action does not require a new maintained method. A repeatedly useful contribution is retained together with grounds, applicability conditions, and checking limits.
 
@@ -65,7 +67,7 @@ DPFs can serve as coherent professional sources. The presence of a DPF, a YAML e
 | Agent environment ADE | Tools, computation, access, and actual technical constraints |
 | Project resources | Sources, decisions, exact editions, results, evidence, and continuation basis |
 
-The current EWR S3S4 configuration connects these contributions for the assigned work. One person and one agent may be sufficient. Additional participants and technical mechanisms are needed when they provide a required property at acceptable cost. Using an external service does not itself include all its infrastructure within EWR S3S4.
+The current EWR S34 configuration connects these contributions for the assigned work. One person and one agent may be sufficient. Additional participants and technical mechanisms are needed when they provide a required property at acceptable cost. Using an external service does not itself include all its infrastructure within EWR S34.
 
 ## Teams working together
 
@@ -100,7 +102,7 @@ CF supplies grounds for SF. SF connects the necessary result to a DMG method and
 
 ### Memebase and DEC
 
-Memebase preserves selected experience from human–AI work across conversations. It records decisions, findings, ideas, and ways of working as engrams with the circumstances in which they help, their conditions of use, and their basis. The memory lives in a separate Markdown directory that can be connected to an EWR S3S4 installation.
+Memebase preserves selected experience from human–AI work across conversations. It records decisions, findings, ideas, and ways of working as engrams with the circumstances in which they help, their conditions of use, and their basis. The memory lives in a separate Markdown directory that can be connected to an EWR S34 installation.
 
 The same directory can hold [shared tasks and events](DEC.md#tasks-events-and-the-structured-index). A connected agent can record or reschedule them and retrieve them by ID, kind, or date. The derived YAML index also carries the cues for finding relevant experience and provides the connection point.
 
@@ -199,13 +201,13 @@ Total cost includes search, reading, execution, checks, corrections, tool suppor
 
 ## Environment development
 
-EWR S3S4 self-development starts with a direct assignment and uses the same architecture. A change must improve the required behavior of the whole while preserving the source basis and a return path. Ordinary accumulation of MP methods does not require changing the entire environment.
+EWR S34 self-development starts with a direct assignment and uses the same architecture. A change must improve the required behavior of the whole while preserving the source basis and a return path. Ordinary accumulation of MP methods does not require changing the entire environment.
 
 Creating or substantively revising a DPF has its own entry to the canonical method in the exact FPF. A sufficient result may be an ordinary fit procedure, an addition to an existing description, or more convenient access. The existence of a coherent MP book does not by itself make it a canonical DPF.
 
 The concept supports AI-native-first: necessary functions are preserved as models, methods, and tools change. The strongest available performer receives admissible work, while the person retains control of goals and responsible decisions. The methodological basis is FPF; the applied repertoire is MethodPack; technical execution is ADE.
 
-Current EWR S3S4 work and development of the project MP use sufficient ADE means without mandatory Python; an available suitable helper is reused. The FPF edition is changed when assigned: a prepared coherent original/index pair is connected with provenance and checking according to [FPF_INDEX.md](FPF_INDEX.md). Local index generation is not a condition of current work.
+Current EWR S34 work and development of the project MP use sufficient ADE means without mandatory Python; an available suitable helper is reused. The FPF edition is changed when assigned: a prepared coherent original/index pair is connected with provenance and checking according to [FPF_INDEX.md](FPF_INDEX.md). Local index generation is not a condition of current work.
 
 ## Changing the concept
 

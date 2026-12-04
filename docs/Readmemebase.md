@@ -2,7 +2,7 @@
 
 **Memebase** stands for **MEM**ory **E**ngram **Base**. **S3S4Memory** is a historical name. Here, *meme* refers to a **MEM**ory **E**ngram.
 
-**Memebase and DEC provide external memory for EWR S3S4.** Memebase stores selected experience from work. DEC (Dynamic Engram Control) retrieves applicable experience, connects related records, and proposes what could be worth keeping. The agent saves new material when you ask it to or confirm a proposal.
+**Memebase and DEC provide external memory for EWR S34.** Memebase stores selected experience from work. DEC (Dynamic Engram Control) retrieves applicable experience, connects related records, and proposes what could be worth keeping. The agent saves new material when you ask it to or confirm a proposal.
 
 **An engram** records a useful finding or way of working, its conditions of applicability, and its source. A cue about when to recall it helps DEC find it in a relevant situation.
 
@@ -23,7 +23,7 @@ The earlier Associative Field architecture is part of the research history. Its 
 | Record or move a task | `Schedule in Memebase`, `Move the task in Memebase` | `Schedule a task in Memebase to think about the article tomorrow at 15:00 Moscow time.` Or `Move the article task to 16:00 Moscow time.` |
 | Find scheduled records | `Show tomorrow’s Memebase tasks` | `Show the tasks and events in Memebase for tomorrow in Moscow time.` |
 
-Task workflows are experimental in EWR S3S4 8.0.1.
+The task workflows introduced in version 8.0.1 are experimental.
 
 ## What Memebase stores
 
@@ -37,7 +37,7 @@ Engrams live in folders named for their capture dates in `YYYY-MM-DD` format.
 
 Start with the current question and refine it as the decision changes. Open an engram if its finding could affect the next step. Check whether its conditions match the current situation. Open its source when the next step depends on precise wording, an edition, or a material condition. Links to websites or files outside Memebase require your permission. A request that already includes reading the source provides that permission.
 
-The **Related engrams** section explains when another record may help with the current question. The DEC procedure for the connected EWR S3S4 installation governs searches and writes. Its address is in `work_support.DEC.procedure` in `ARCHITECTURE.json`.
+The **Related engrams** section explains when another record may help with the current question. The DEC procedure for the connected EWR S34 installation governs searches and writes. Its address is in `work_support.DEC.procedure` in `ARCHITECTURE.json`.
 
 Among equally applicable engrams, prefer the most recently used, using the capture date for a new record. Break ties by higher use count and then by ID. Update the last-use date and count when you adopt the engram as a basis for work, following the DEC procedure.
 

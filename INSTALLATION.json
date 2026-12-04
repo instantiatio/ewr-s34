@@ -1,17 +1,17 @@
 {
-  "kind": "clean_EWR_S3S4_distribution",
-  "version": "8.0.5",
+  "kind": "clean_EWR_S34_distribution",
+  "version": "8.0.6",
   "research_stage": "Eternal Alpha",
-  "product_name": "EWR S3S4",
-  "display_name": "EWR S3S4 8.0.5 Eternal Alpha",
-  "distribution_root": "EWR-S3S4-8.0.5-Eternal-Alpha",
+  "product_name": "EWR S34",
+  "display_name": "EWR S34 8.0.6 Eternal Alpha",
+  "distribution_root": "EWR-S34-8.0.6-Eternal-Alpha",
   "current_pack": "base-v3.17",
   "active_method_descriptions": 37,
   "project_application_history": "empty",
   "scope": "Exact clean-distribution files. Project directories are empty; working history and intermediate candidates are separate. Inventory does not qualify methods or authority.",
   "inventory_self_reference": "INSTALLATION.json does not hash itself. SHA-256 of the complete ZIP, including this inventory, is in the separate .zip.sha256 file.",
   "published": false,
-  "previous_inventory_sha256": "b0c7c51123c2361682cf048487642acf1544baf4804d18f1c8b82afa7455d964",
+  "previous_inventory_sha256": "1c37c6ec72ca0bbb1273bfd4d61b66d88564b4ca31c6205e51a921651f670287",
   "runtime_exclusions": [
     "project/**",
     "methods/.activation/**",
@@ -19,72 +19,72 @@
   ],
   "files": {
     "AGENTS.md": {
-      "bytes": 16204,
-      "sha256": "739933e0f6e324291c69d8b83820fff34a4175845d536767ae5e5cace5f72646"
+      "bytes": 16196,
+      "sha256": "f79238adc5cf2629a9801f9f1fbe5796e136658feaec1b742799371ddced0ec0"
     },
     "ARCHITECTURE.json": {
-      "bytes": 26633,
-      "sha256": "9c8a0d42900a413bda54ea5cbb8f6000da0e233de9c81cbcacd66ee7334e8ad7"
+      "bytes": 26630,
+      "sha256": "3602abfdc756a73428bf4c82b5c5d8c88f0f3245e22defa15d99934c9e05d20d"
     },
     "LICENSE": {
       "bytes": 1086,
       "sha256": "ef4da070e506cd1018f449fc78bae57537b96f797264cf56f133e411b5b611ec"
     },
     "ORIGINS.json": {
-      "bytes": 44786,
-      "sha256": "d82bab6f940798e52e5d44c890c03398717c9ed659502553a6964c820a5ce8b9"
+      "bytes": 44785,
+      "sha256": "7fe615aeb247ec435b2458bb22da77e6f0ac9799e91fc5f084578383682eee03"
     },
     "PACKAGE.json": {
-      "bytes": 7530,
-      "sha256": "b2375081f371328b0fc61cfb47cf7e4c1c578579af86f7d85ec962d291ec7f0b"
+      "bytes": 7923,
+      "sha256": "ba7c4965409e44449ef96d5876cd10cafd025ab3bd68ee1f1048ac212b6fa289"
     },
     "README.md": {
-      "bytes": 7444,
-      "sha256": "6cadf49e09a35b697f2381d7cba4ca5abfff84c36ac9bdfd0764c158e4873476"
+      "bytes": 7446,
+      "sha256": "34093724c21f2ddf47335f58e3b79e475d85d386125a5d82c90ab79977dfb6e6"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 11359,
-      "sha256": "10e5fb5ee1a9ca74d55d1dc870d4bb7cfdb8fa81cac7ea87110e5163c5e38bbb"
+      "bytes": 11827,
+      "sha256": "55dd5bc301ef62fd638454b8438d21f0441b5acc52a4a9f03d4dbfbcec44f95d"
     },
     "STATUS.md": {
-      "bytes": 13115,
-      "sha256": "f5769b9cfa6fec8fe3a2ac532e96634e1732551d31f1ea0ba3f45afca79c8a78"
+      "bytes": 13481,
+      "sha256": "e5a586d703d7a804bb14863b1aac3dfc874d6c5015a57f200755404bf0335b50"
     },
     "docs/BASE_METHODS.md": {
       "bytes": 907,
       "sha256": "ce788c47b9e5d8a4c2109d6fb82b3a19f881a67c444f96e113bd01660d9c5094"
     },
     "docs/DEC.md": {
-      "bytes": 46440,
-      "sha256": "950b94866e6ea62b7ac953d8a81d7581673b6103f4cbd4fae4f5c90a1128ee3e"
+      "bytes": 46438,
+      "sha256": "517ab6c614d58dca07f337add89750497d12292134f3e37140d1b2a75fee6f4f"
     },
     "docs/DPF_CREATION.md": {
       "bytes": 6118,
       "sha256": "cae9fb231840243a7b700501e26e0b81d3b413627f66500dcf330b0795236cc5"
     },
     "docs/EWR_CONOPS.md": {
-      "bytes": 28336,
-      "sha256": "54799325f8c3abb862dc458a8fdcbdeefef321293c98c26425d9b936beb31dd0"
+      "bytes": 28364,
+      "sha256": "8865e98ccdfbd65e32ae7ed423c3b378c6987c74bf8896dab9e36ffa9e58c2a7"
     },
     "docs/Engram template.md": {
       "bytes": 2140,
       "sha256": "2d3baa7703b33c98d0d4ffdd07eeeca0c6f3072b77cf323ac10a257c2e19ce03"
     },
     "docs/FILES.md": {
-      "bytes": 2632,
-      "sha256": "f725c8475b872bb0f2de3bf56a2410ad888edd131edff04f2e6cdd7427eb6343"
+      "bytes": 2631,
+      "sha256": "f6feb022366506598f9292a6440f8eebcac0de461f07307d831dbd9edd75ca01"
     },
     "docs/FPF_COMPATIBILITY.md": {
-      "bytes": 2772,
-      "sha256": "c4dd8652b56503d5e3fa8cc7b4c00e8fe456b7896f3c405168906bdb0d6d51d8"
+      "bytes": 3435,
+      "sha256": "f9be03aa836cc616166bcfde3cda12c3fe519b56de2c0d95c0e55ba4a907e586"
     },
     "docs/FPF_INDEX.md": {
-      "bytes": 7580,
-      "sha256": "aff38b8476e23f7f21a6fca69a1be2962577b34db7d3276885b9a5057c59a009"
+      "bytes": 7578,
+      "sha256": "ba6fbe5220834e43cf8fc4c94463e0767751b31070e28150114766e3c1ba16f9"
     },
     "docs/IEWR_CONOPS.md": {
-      "bytes": 2299,
-      "sha256": "eae748b05d3f99dbd2c146448ab94702f65f4974afaefb2662bd09bfdcf07f61"
+      "bytes": 2296,
+      "sha256": "c382663f3536643490a4911bfc1e257329a1e499204d6c49992ef46a0b70c38b"
     },
     "docs/MATERIALS.md": {
       "bytes": 2571,
@@ -95,60 +95,60 @@
       "sha256": "4e0aba5e584aee1cc25df6c502901a1fc6b4e02968da2792f5312be1083fe52e"
     },
     "docs/METHOD_CATALOG.md": {
-      "bytes": 5212,
-      "sha256": "cc1b9103b683ec0816337c66a12c11b0f66eea248193fa746b678a3c23591f00"
+      "bytes": 5210,
+      "sha256": "c16aedf178532ae2e1b9d486abdb764836e9c16540979a2604131b0df6ee9670"
     },
     "docs/METHOD_SOURCE_NOTICES.md": {
-      "bytes": 10676,
-      "sha256": "03b50d3b51c55f1cfb15be07140d21a73aaea157fea40fd70535d77a07972555"
+      "bytes": 10696,
+      "sha256": "df5593057ec5a342f51ec5184cdbad23540039e9b43a389ab57492eacd40b8aa"
     },
     "docs/METHOD_USE_LOG.md": {
       "bytes": 3860,
       "sha256": "53534c3634751675b6af891020fdb17e585c74273c532012a58362e704b8c82d"
     },
     "docs/MINI_CONOPS.md": {
-      "bytes": 10399,
-      "sha256": "2adadd0a71a8ff0299c5f077cfc40001d65c3238f779232ba4e5c4af65455cd7"
+      "bytes": 10391,
+      "sha256": "e88d52208735d16fbc3b0dced7272eb4127864dac9839a8cf82e09a5b4364ab8"
     },
     "docs/PORTABILITY.md": {
-      "bytes": 1847,
-      "sha256": "74b57ceb1a3abde7d641aa8da2c376ff04a5a309b5c312ed3186769bbe8e80d8"
+      "bytes": 1846,
+      "sha256": "2179e64a087f713238df4d20b94a9c9df1fd7df6ba26c8fe6c8e96b3e967d82b"
     },
     "docs/PROJECT_METHODS.md": {
-      "bytes": 2483,
-      "sha256": "6abbb61775055525b6390b9ae173dbe1c9995a2e49b17439030ef1e1e510e9d2"
+      "bytes": 2482,
+      "sha256": "316878ef6807a17deaabc77f8134ae1b8bf7d0be413ff16d88143e5a2f4a8f8a"
     },
     "docs/Readmemebase.md": {
-      "bytes": 7605,
-      "sha256": "04322e07828e7a7e0ce97adb7a7c754c3066347ab60a5d5b171f8915ba055ba7"
+      "bytes": 7617,
+      "sha256": "83ac0b67acdfd648e10e70ccaf613e6c207df09f94e7c309e9a45b25c473fe84"
     },
     "docs/SELF_DEVELOPMENT.md": {
-      "bytes": 16136,
-      "sha256": "fc41c76f85d54af7728dd3f34e8661e2c9cad914b7f3430db1ff77d570c81b7f"
+      "bytes": 16125,
+      "sha256": "c2b73c3c08171010b55cd99cbb6cc01067bd4012d19ac972590423595595c707"
     },
     "docs/SOURCE_RECONCILIATION.md": {
-      "bytes": 6843,
-      "sha256": "8b9aa32846021467ff2ed1ecfdc02c4d91455e5ceb71479c80d345f6e75e8e8f"
+      "bytes": 6842,
+      "sha256": "949b6624c704b9ec072b28190b5dd5782c8f8fb2f3bfa2bd23d1a904fd705aa8"
     },
     "external-sources/fpf/FPF-Spec.md": {
-      "bytes": 18805428,
-      "sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8"
+      "bytes": 19373889,
+      "sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b"
     },
     "external-sources/fpf/LICENSE": {
       "bytes": 18656,
       "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
     },
     "external-sources/fpf/LICENSING.md": {
-      "bytes": 3490,
-      "sha256": "686ee0b66f8564b6a51b21b2007e5572989d2a20f6ebf51f60129f73108e15e2"
+      "bytes": 3520,
+      "sha256": "870a69c92b36a5f74fae9078c907ce1fcd1c7ef19bf70920e4f964a0f38b14e8"
     },
     "external-sources/fpf/SOURCE.json": {
-      "bytes": 2714,
-      "sha256": "afd23a3c35c8437609a855f7976c56fc78058596bd19942a6e0aa2bef58259fc"
+      "bytes": 3265,
+      "sha256": "7a03c6649e6e13ac107a1ae787a3c5afc31320c50f6a9baa8c515be8b8e410ed"
     },
     "external-sources/fpf/USING-FPF.md": {
-      "bytes": 19928,
-      "sha256": "1130183f7f2af627c665c606b0075932f9dc66c59db40c87794b02010c86a9ed"
+      "bytes": 25104,
+      "sha256": "cb10228182812299e8efcbc51d5d7796ac4a4cdac5fa0cbdab5dca7126b87a9d"
     },
     "methods/METHOD_PACK.md": {
       "bytes": 392348,
@@ -156,15 +156,15 @@
     },
     "methods/index.yaml": {
       "bytes": 394611,
-      "sha256": "ada3885a599e60fa8a73d849c422142250a7d2e74a4b347aeb8d208b397dd085"
+      "sha256": "beac484256099865ac66ac9679a420282bc5aa4b75563f1cb932da54d1d56563"
     },
     "navigation/fpf-index.yaml": {
-      "bytes": 2719917,
-      "sha256": "f8ad62347545ed4441ee84a66ec57360e7f8545c56d1fdb0b211a1ab9ac301e3"
+      "bytes": 2720819,
+      "sha256": "50829e8550d7b5c39bb5dc6412763464db97025bcf22ef39c001a9b88c0fe0a9"
     },
     "navigation/task-entries.yaml": {
-      "bytes": 50548,
-      "sha256": "9d7019fe4ab112fe5a423c27dfc7626a8c4b31c0febe4b132f71a59f370679c1"
+      "bytes": 50547,
+      "sha256": "7a90630e55d46fd96a4988670f7b64927f4ce2c06c5596c6d9460ca7df6d4022"
     },
     "tools/build_fpf_index.py": {
       "bytes": 9505,
@@ -180,10 +180,10 @@
     }
   },
   "source_update": {
-    "date": "2026-11-21",
-    "FPF_commit": "25335ed69b71702b18d801f38f211e380a68fd45",
-    "previous_FPF_commit": "c3b34de07a6bd2df85c7081a4c367fd09978079c",
-    "scope": "New exact general FPF pair, historical-basis preservation, source reference repairs and refreshed local clean archive; no publication."
+    "date": "2026-12-04",
+    "FPF_commit": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+    "previous_FPF_commit": "25335ed69b71702b18d801f38f211e380a68fd45",
+    "scope": "Updated FPF originals and author terms, rebuilt structural navigation, and revalidated current source routes."
   },
   "product_rename": {
     "date": "2026-11-21",
@@ -193,11 +193,11 @@
     "scope": "Active product naming and README; historical source names, method bodies and functional rules retained."
   },
   "version_update": {
-    "date": "2026-11-27",
-    "from": "8.0.4",
-    "to": "8.0.5",
+    "date": "2026-12-04",
+    "from": "8.0.5",
+    "to": "8.0.6",
     "major_rule": "The first numeric component denotes an architectural change.",
-    "scope": "Verify useful links in a new engram before reporting the save."
+    "scope": "FPF edition and source-route update."
   },
   "methodpack_profile": {
     "baseline": "base-v3.17",

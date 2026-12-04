@@ -1,12 +1,12 @@
-# EWR S3S4: Architecture and Mini ConOps
+# EWR S34: Architecture and Mini ConOps
 
-*EWR S3S4 8.0.5 Eternal Alpha · 27 November 2026*
+*EWR S34 8.0.6 Eternal Alpha · 4 December 2026*
 
 <!-- Three conceptual pages; two explicit breaks for printing and export. -->
 
 ## 1/3. Architecture: human, methodology, work
 
-**EWR S3S4 is an engineering environment for human–AI collaboration.** The person sets intent, the value of the result, and limits of autonomy. AI helps form the necessary work, select a method, perform the assignment, and check the result for its use. A system already in operation with accumulated context can be the starting point.
+**EWR S34 is an engineering environment for human–AI collaboration.** The person sets intent, the value of the result, and limits of autonomy. AI helps form the necessary work, select a method, perform the assignment, and check the result for its use. A system already in operation with accumulated context can be the starting point.
 
 The architecture rests on **Instructions + FPF + MethodPack**. Instructions connect the environment, sources, and current rules. **FPF—First Principles Framework by Anatoly Levenchuk—provides general concepts, principles, and methods. MethodPack (MP) contains applied methods and project experience.** The model's domain knowledge and available sources supplement this basis.
 
@@ -34,7 +34,7 @@ Human ⇄ HI ⇄ Generative Core: CF · SF · DMG
                  Work · effects · result
 ```
 
-Results and feedback update context, the system representation, and ways of working. These functions support both domain activity and management of EWR S3S4 itself. Changing the environment starts with the corresponding human assignment.
+Results and feedback update context, the system representation, and ways of working. These functions support both domain activity and management of EWR S34 itself. Changing the environment starts with the corresponding human assignment.
 
 <div style="break-after: page; page-break-after: always;"></div>
 
@@ -46,7 +46,7 @@ A new choice follows **FPF → MethodPack → missing development**. First, the 
 
 ### What MethodPack accumulates
 
-MethodPack is a **coherent applied project repertoire**: one book with thematic blocks and a YAML index. It contains methods supporting EWR S3S4 work, general-purpose methods, and accumulated specialization. One method can serve several areas of use.
+MethodPack is a **coherent applied project repertoire**: one book with thematic blocks and a YAML index. It contains methods supporting EWR S34 work, general-purpose methods, and accumulated specialization. One method can serve several areas of use.
 
 A useful method's description preserves:
 
@@ -97,9 +97,9 @@ Inputs go in `project/source/`, reference materials in `project/reference/`, res
 
 **Success is a fit result within the mandate and at reasonable total cost**, with understandable checking grounds and the ability to continue. AI-native-first means readiness to change models, tools, and specific methods as capabilities develop while preserving human goals and engineering responsibility.
 
-*Description basis: [EWR S3S4 ConOps](EWR_CONOPS.md), [MethodPack rules](PROJECT_METHODS.md), [current-pair maintenance](METHODPACK_CHECK.md#current-pair-profile).*
+*Description basis: [EWR S34 ConOps](EWR_CONOPS.md), [MethodPack rules](PROJECT_METHODS.md), [current-pair maintenance](METHODPACK_CHECK.md#current-pair-profile).*
 
-Current EWR S3S4 work and development of the project MP use sufficient ADE means without mandatory Python; an available suitable helper is reused. Changing the FPF edition is maintenance of the methodological basis: when assigned, a prepared coherent original/index pair is connected with provenance and checking according to [FPF_INDEX.md](FPF_INDEX.md). Local index generation is not a condition of current work.
+Current EWR S34 work and development of the project MP use sufficient ADE means without mandatory Python; an available suitable helper is reused. Changing the FPF edition is maintenance of the methodological basis: when assigned, a prepared coherent original/index pair is connected with provenance and checking according to [FPF_INDEX.md](FPF_INDEX.md). Local index generation is not a condition of current work.
 
 ### Grounds for decisions and readiness
 

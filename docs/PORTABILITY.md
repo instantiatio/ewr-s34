@@ -1,6 +1,6 @@
 # Portability and maintenance means
 
-EWR S3S4 works through the agent execution environment (ADE): source reading, reasoning, authorized file operations, execution where needed and communication. Markdown/JSON/YAML copies do not create unavailable tools, credentials, competence or permissions.
+EWR S34 works through the agent execution environment (ADE): source reading, reasoning, authorized file operations, execution where needed and communication. Markdown/JSON/YAML copies do not create unavailable tools, credentials, competence or permissions.
 
 | Work | Sufficient means and limits |
 | --- | --- |

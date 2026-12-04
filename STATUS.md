@@ -1,6 +1,10 @@
-# EWR S3S4 8.0.5 Eternal Alpha status
+# EWR S34 8.0.6 Eternal Alpha status
 
-[PACKAGE.json](PACKAGE.json) records the exact source edition and repository for EWR S3S4. [README](README.md) describes use and memory connection.
+[PACKAGE.json](PACKAGE.json) records the exact source edition and repository for EWR S34. [README](README.md) describes use and memory connection.
+
+## 8.0.6 — FPF edition and verification scope
+
+The installed FPF documents are pinned in [SOURCE.json](external-sources/fpf/SOURCE.json). The structural index and current source routes were checked against this edition. The MethodPack retains its 37 baseline descriptions. See [FPF compatibility](docs/FPF_COMPATIBILITY.md) for the scope of comparison.
 
 ## 8.0.5 — Verify useful links before confirming a save
 
@@ -58,7 +62,7 @@ Human selected 8.0.0 as the architectural milestone. Checks for this designation
 
 | Subject | Scope |
 | --- | --- |
-| Product and source identity | Active naming, repository metadata, release root and ConOps links use EWR S3S4. Predecessor names remain in provenance, original texts, earlier observations and explicit compatibility addresses. |
+| Product and source identity | Product naming, repository metadata, release root and ConOps links agreed for that edition. Predecessor names remain in provenance, original texts, earlier observations and explicit compatibility addresses. |
 | Preservation | The current FPF original, index section structure and author terms, all 37 applied method bodies, individual editions and historical snapshots are unchanged. The provenance owner label and its index hash binding use the new product name. Pack base-v3.19 is a title/metadata change. |
 | External memory | README connection claims are compared with the actual DEC procedure. Only product-name and ConOps-link substitutions affect DEC documentation; the working connection is preserved. The extracted clean package starts with DEC disabled and no memory path. |
 | Files and package | Source/index checks, MethodPack validation, local paths/anchors, active-name checks and inventory/hash checks on the extracted ZIP cover the renamed files. No new empirical efficacy trial or remote publication is claimed. |

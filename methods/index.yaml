@@ -76,11 +76,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39.RP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 88924,
-            "end_line": 89121
+            "start_line": 89184,
+            "end_line": 89381
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -90,11 +90,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.2.DE",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 12234,
-            "end_line": 12420
+            "start_line": 12266,
+            "end_line": 12452
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -104,11 +104,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.1.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 11448,
-            "end_line": 11649
+            "start_line": 11480,
+            "end_line": 11681
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -118,11 +118,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.0.2.MA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 126698,
-            "end_line": 126858
+            "start_line": 127044,
+            "end_line": 127204
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -132,11 +132,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.0.2.RC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 126859,
-            "end_line": 127036
+            "start_line": 127205,
+            "end_line": 127384
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -270,11 +270,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39.MF",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 88339,
-            "end_line": 88516
+            "start_line": 88599,
+            "end_line": 88776
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -284,11 +284,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39.MC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 89376,
-            "end_line": 89594
+            "start_line": 89636,
+            "end_line": 89854
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -298,11 +298,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -312,11 +312,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Only the missing general contribution; the local file convention remains in this body.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -609,11 +609,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Read the source section and its conditions when this contribution is needed for the selected application; not a mandatory sequence",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -623,11 +623,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.6.3.RT",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 19423,
-            "end_line": 19939
+            "start_line": 19463,
+            "end_line": 19979
           },
           "compatibility": "Read the source section and its conditions when this contribution is needed for the selected application; not a mandatory sequence",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -637,11 +637,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.5.PI",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 52825,
-            "end_line": 53056
+            "start_line": 52996,
+            "end_line": 53231
           },
           "compatibility": "Read the source section and its conditions when this contribution is needed for the selected application; not a mandatory sequence",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -651,11 +651,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.1.DR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 10478,
-            "end_line": 10686
+            "start_line": 10508,
+            "end_line": 10716
           },
           "compatibility": "Read the source section and its conditions when this contribution is needed for the selected application; not a mandatory sequence",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1440,11 +1440,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59255,
-            "end_line": 59975
+            "start_line": 59444,
+            "end_line": 60164
           },
           "compatibility": "Choice membership, rule, and result; does not itself elicit every value model or construct domain consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1454,11 +1454,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Reachable value of inquiry and advice against full burden, current force of disputed requirements.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1468,11 +1468,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and connection with development. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1612,11 +1612,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.6",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32276,
-            "end_line": 32761
+            "start_line": 32347,
+            "end_line": 32832
           },
           "compatibility": "Direct subject and bounded project focus or ChoiceResult; not construction of a general engineering focus from a label.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1626,11 +1626,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Formation of complete candidates and their comparability for one result; choice and domain implementation remain separate.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1640,11 +1640,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and connection with development. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1654,11 +1654,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of a source from the result, backward and forward construction, and explicit joins; a sufficient direct domain Method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1668,11 +1668,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.PAD",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83908,
-            "end_line": 84276
+            "start_line": 84139,
+            "end_line": 84506
           },
           "compatibility": "Architectural-decision relation and a constructive decision path; supplied engineering candidates and evidence remain necessary.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1682,11 +1682,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.5.SD",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 53057,
-            "end_line": 53253
+            "start_line": 53232,
+            "end_line": 53428
           },
           "compatibility": "Only the optional collaborative domain-behaviour branch; recover needed result, capable participants, inspectable reasoning and supported return.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1696,11 +1696,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.3.TR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 12983,
-            "end_line": 13223
+            "start_line": 13015,
+            "end_line": 13257
           },
           "compatibility": "Only when a qualitative event account needs an explicit state-change rule; recover state/step, operation semantics, invariants and unresolved guarantees.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1870,11 +1870,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Formation of complete candidates for the same result and equal comparison conditions; choice and domain implementation remain separate.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1884,11 +1884,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of a source from the result, backward and forward construction, and explicit joins; a sufficient direct domain method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -1898,11 +1898,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and development connection. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2013,11 +2013,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of sources from the needed result, backward and forward construction, and explicit joins; a sufficient direct domain Method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2027,11 +2027,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and connection with development. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2041,11 +2041,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59255,
-            "end_line": 59975
+            "start_line": 59444,
+            "end_line": 60164
           },
           "compatibility": "Choice membership, rule, and result; does not itself elicit every value model or construct domain consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2055,11 +2055,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Reachable value of inquiry into a question and advice against full burden, current force of disputed requirements.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2069,11 +2069,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Source change at claim scale, actual direct dependency and coverage, independently governed rechecking of the subject.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2083,11 +2083,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.9",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 33639,
-            "end_line": 33828
+            "start_line": 33710,
+            "end_line": 33899
           },
           "compatibility": "Suitability assessment of an available result, justified bounded acquisition, supplier responsibility, receiving use, and local reconsideration.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2097,11 +2097,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.36",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 85552,
-            "end_line": 86019
+            "start_line": 85784,
+            "end_line": 86255
           },
           "compatibility": "Distinctions of cultural continuation and intervention; domain execution and outcome justification retain their own evidence.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2267,11 +2267,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of a source from the result, backward and forward construction, and explicit joins; a sufficient direct domain method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2281,11 +2281,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and development connection. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2295,11 +2295,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Formation of complete candidates for the same result and equal comparison conditions; choice and domain implementation remain separate.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2419,11 +2419,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.24",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 67642,
-            "end_line": 68106
+            "start_line": 67852,
+            "end_line": 68325
           },
           "compatibility": "Planning invocation of a fixed action; actual execution and application of the effect are explicitly outside the planning result.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2433,11 +2433,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.9",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 33639,
-            "end_line": 33828
+            "start_line": 33710,
+            "end_line": 33899
           },
           "compatibility": "Suitability checking of an available result, useful bounded acquisition, supplier ownership, recipient use, and local resumption.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2447,11 +2447,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and development connection. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2461,11 +2461,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.8",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32999,
-            "end_line": 33260
+            "start_line": 33070,
+            "end_line": 33331
           },
           "compatibility": "Continuation configuration and a direct domain recovery probe; not a universal memory or checkpoint mechanism.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2475,11 +2475,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of a source from the result, backward and forward construction, and explicit joins; a sufficient direct domain method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2489,11 +2489,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Formation of complete candidates for the same result and equal comparison conditions; choice and domain implementation remain separate.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2503,11 +2503,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59255,
-            "end_line": 59975
+            "start_line": 59444,
+            "end_line": 60164
           },
           "compatibility": "List of alternatives, choice rule, and result; does not itself elicit every value model or construct domain consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2517,11 +2517,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Reachable value of inquiry or advice against full costs and burden, current force of disputed requirements.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2694,11 +2694,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of sources from the needed result, backward and forward construction, and explicit joins; a sufficient direct domain Method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2708,11 +2708,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and connection with development. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2722,11 +2722,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Construction of complete candidates for one result under comparable conditions; choice and domain implementation remain separate.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2736,11 +2736,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59255,
-            "end_line": 59975
+            "start_line": 59444,
+            "end_line": 60164
           },
           "compatibility": "Choice membership, rule, and result; does not itself elicit every value model or construct domain consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2750,11 +2750,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Reachable value of inquiry into a question and advice against full burden, current force of disputed requirements.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2764,11 +2764,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Source change at claim scale, actual direct dependency and coverage, independently governed rechecking of the subject.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2778,11 +2778,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.9",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 33639,
-            "end_line": 33828
+            "start_line": 33710,
+            "end_line": 33899
           },
           "compatibility": "Suitability assessment of an available result, justified bounded acquisition, supplier responsibility, receiving use, and local reconsideration.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2792,11 +2792,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.36",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 85552,
-            "end_line": 86019
+            "start_line": 85784,
+            "end_line": 86255
           },
           "compatibility": "Distinctions of cultural continuation and intervention; domain execution and outcome justification retain their own evidence.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2806,11 +2806,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.CD",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 90529,
-            "end_line": 90747
+            "start_line": 90789,
+            "end_line": 91007
           },
           "compatibility": "Changed problem and obtaining way; preserve original need, joint conditions and independently valid results.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -2820,11 +2820,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.5.SD",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 53057,
-            "end_line": 53253
+            "start_line": 53232,
+            "end_line": 53428
           },
           "compatibility": "Joint construction when participant contributions must form a substantive answer; adequate direct answer remains sufficient.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3026,11 +3026,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.2.8.PER",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 8834,
-            "end_line": 9161
+            "start_line": 8843,
+            "end_line": 9180
           },
           "compatibility": "Exact permission, grant, exercise, and conflict; does not supply concrete policy or jurisdiction.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3040,11 +3040,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Claim-linked evidence and source provenance, dependent-use limit; does not independently establish the content of the domain conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3054,11 +3054,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.12",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 131140,
-            "end_line": 131426
+            "start_line": 131492,
+            "end_line": 131778
           },
           "compatibility": "Promise, outcome, window, and acceptance result; the content of the institutional execution rule is obtained separately.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3068,11 +3068,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.27.TA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 70731,
-            "end_line": 71017
+            "start_line": 70955,
+            "end_line": 71241
           },
           "compatibility": "Temporal subject, predicate, reference point, window, currentness, and reconsideration; does not establish dates.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3082,11 +3082,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.7",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32762,
-            "end_line": 32998
+            "start_line": 32833,
+            "end_line": 33069
           },
           "compatibility": "Direct seven-step selection of the next action for a situation with exact branch, authority, execution, feedback, and stop.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3096,11 +3096,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3110,11 +3110,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Joining observation, choice, and actual implementation, conditions of time, resources, and permission, and targeted return of consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3124,11 +3124,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3138,11 +3138,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.5",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32043,
-            "end_line": 32275
+            "start_line": 32110,
+            "end_line": 32346
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3152,11 +3152,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DBR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60177,
-            "end_line": 60367
+            "start_line": 60369,
+            "end_line": 60559
           },
           "compatibility": "Recover actual dependency, assess suitability of a later result, affect only dependent use, prepare the actual next decision, and stop.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3166,11 +3166,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.1.MI",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 11650,
-            "end_line": 11908
+            "start_line": 11682,
+            "end_line": 11940
           },
           "compatibility": "Bounded introduction with truthful candidate/admitted status, receiving use, observation, and retention, change, or reconsideration.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3180,11 +3180,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.2.8",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 8496,
-            "end_line": 8833
+            "start_line": 8504,
+            "end_line": 8842
           },
           "compatibility": "Duty bearer and subjects, constitutive grounds, scope, validity, and performance; a description does not create policy.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3410,11 +3410,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.1.SCR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 3646,
-            "end_line": 3914
+            "start_line": 3638,
+            "end_line": 3906
           },
           "compatibility": "System-dependent question and a sufficient exit to a domain pattern.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3424,11 +3424,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3438,11 +3438,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.8",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32999,
-            "end_line": 33260
+            "start_line": 33070,
+            "end_line": 33331
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3452,11 +3452,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3466,11 +3466,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Value of a method variant in a situation, current alternatives, learning, transition and repeated-execution burden, bounded maintenance or stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3480,11 +3480,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Joining observation, choice, and actual implementation, conditions of time, resources, and permission, and targeted return of consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3627,11 +3627,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.5",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32043,
-            "end_line": 32275
+            "start_line": 32110,
+            "end_line": 32346
           },
           "compatibility": "Readiness of the next consuming operation; readiness is not permission.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3641,11 +3641,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.2.8.PER",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 8834,
-            "end_line": 9161
+            "start_line": 8843,
+            "end_line": 9180
           },
           "compatibility": "Exact distinction between permission, its grant, exercise, and conflict; does not supply concrete policies or jurisdiction.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3655,11 +3655,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59255,
-            "end_line": 59975
+            "start_line": 59444,
+            "end_line": 60164
           },
           "compatibility": "Choice only within the active available OptionSet; does not construct missing professional operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3669,11 +3669,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.27.TA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 70731,
-            "end_line": 71017
+            "start_line": 70955,
+            "end_line": 71241
           },
           "compatibility": "The direct named source Solution; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3683,11 +3683,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.2.8",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 8496,
-            "end_line": 8833
+            "start_line": 8504,
+            "end_line": 8842
           },
           "compatibility": "Duty bearer and referents, constitutive grounds, scope, validity, and performance; a description does not create policy.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3697,11 +3697,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DBR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60177,
-            "end_line": 60367
+            "start_line": 60369,
+            "end_line": 60559
           },
           "compatibility": "Recover actual reliance on grounds, establish suitability of a later result, affect only dependent use, prepare the actual next decision, and stop.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3711,11 +3711,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.12",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 131140,
-            "end_line": 131426
+            "start_line": 131492,
+            "end_line": 131778
           },
           "compatibility": "Promise, outcome, window, and acceptance result; the content of the institutional execution rule is obtained separately.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3870,11 +3870,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.5",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32043,
-            "end_line": 32275
+            "start_line": 32110,
+            "end_line": 32346
           },
           "compatibility": "Readiness of the next consuming operation; readiness does not mean permission.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3884,11 +3884,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.1.6",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 44903,
-            "end_line": 45151
+            "start_line": 44988,
+            "end_line": 45240
           },
           "compatibility": "Aggregation of measured resources, intersection, and removal of double counting; not a queueing or scheduling theorem.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -3898,11 +3898,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.CRC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59976,
-            "end_line": 60176
+            "start_line": 60165,
+            "end_line": 60368
           },
           "compatibility": "Finite comparison of S0, change, and S1 with protected and resource coordinates and interactions.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4011,11 +4011,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.1.6",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 44903,
-            "end_line": 45151
+            "start_line": 44988,
+            "end_line": 45240
           },
           "compatibility": "Measurable resource aggregation, overlap, and removal of double counting; not a queueing or scheduling theorem.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4025,11 +4025,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.27.TA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 70731,
-            "end_line": 71017
+            "start_line": 70955,
+            "end_line": 71241
           },
           "compatibility": "Temporal subject, predicate, reference point, window, currentness, and reopening; does not establish dates.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4039,11 +4039,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Complete execution and support alternatives, executable joins, allocation of capabilities, time, and support; local operational and strategic models remain separate inputs.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4174,11 +4174,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "The direct named source Solution; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4188,11 +4188,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.JF",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 92523,
-            "end_line": 92734
+            "start_line": 92783,
+            "end_line": 92994
           },
           "compatibility": "Joint reachability with established suitability, distinction among simultaneity, sequence, and alternatives, shared needs, protection, transition, recovery, and a bounded verdict.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4202,11 +4202,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Joining observation, choice, and actual implementation, time, resource, and permission conditions, and targeted return according to consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4337,11 +4337,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Claim-linked evidence, source provenance, and reliance limit; does not independently establish the content of the domain conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4351,11 +4351,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.1.6",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 44903,
-            "end_line": 45151
+            "start_line": 44988,
+            "end_line": 45240
           },
           "compatibility": "Aggregation of measured resources, overlap, and deduplication; not a queueing or scheduling theorem.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4365,11 +4365,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Useful reachable inquiry, continuation, or stopping against full costs and burden.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4488,11 +4488,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.1.CSD",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 3915,
-            "end_line": 4210
+            "start_line": 3907,
+            "end_line": 4202
           },
           "compatibility": "Discovery of consequence-bearing systems while distinguishing actual and proposed state.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4502,11 +4502,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4516,11 +4516,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.2.8.PER",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 8834,
-            "end_line": 9161
+            "start_line": 8843,
+            "end_line": 9180
           },
           "compatibility": "Exact permission, grant, exercise, and conflict; does not supply concrete policy or jurisdiction.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4530,11 +4530,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Construct complete materially different ways to one result with comparability, unknowns, acceptance, authority, burden, and fixation for choice.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4544,11 +4544,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.DC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 92272,
-            "end_line": 92522
+            "start_line": 92532,
+            "end_line": 92782
           },
           "compatibility": "Whole proposed directions from a contribution and current S0, materially different grounds, support configurations, and finite comparison.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4558,11 +4558,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.2.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 5074,
-            "end_line": 5437
+            "start_line": 5070,
+            "end_line": 5433
           },
           "compatibility": "Direct assignment kind, local domain, additional participants, predicate, and relation-instance identity; missing-governor and separate adjacent relations. The local institution supplies the assignment rule.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4572,11 +4572,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.6.REL",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 16462,
-            "end_line": 16890
+            "start_line": 16496,
+            "end_line": 16924
           },
           "compatibility": "Discipline of the direct relation, predicate, applicability, identity, and actual participants; a general relation does not replace a missing governor.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4586,11 +4586,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.JF",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 92523,
-            "end_line": 92734
+            "start_line": 92783,
+            "end_line": 92994
           },
           "compatibility": "Assessed joint reachability, distinction among simultaneity, sequence, and alternatives, shared needs, protection, transition, recovery, and a bounded conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4758,11 +4758,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.15.8",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32999,
-            "end_line": 33260
+            "start_line": 33070,
+            "end_line": 33331
           },
           "compatibility": "Work-execution configuration, joins with the recipient, and recovery checking.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4772,11 +4772,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.1.MI",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 11650,
-            "end_line": 11908
+            "start_line": 11682,
+            "end_line": 11940
           },
           "compatibility": "Bounded implementation with truthful candidate or admitted status, recipient use, observation, retention, change, and resumption.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4786,11 +4786,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Joining observation, choice, and actual implementation, time, resource, and permission conditions, and targeted return of consequences.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4800,11 +4800,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.36.MC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 96232,
-            "end_line": 96567
+            "start_line": 96493,
+            "end_line": 96828
           },
           "compatibility": "Direct source solution at the specific address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4814,11 +4814,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Direct source solution at the specific address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4828,11 +4828,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Complete execution and provision alternatives, executable joins, allocation of capability, time, and support; local operational and strategic models remain separate inputs.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4842,11 +4842,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.JF",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 92523,
-            "end_line": 92734
+            "start_line": 92783,
+            "end_line": 92994
           },
           "compatibility": "Joint reachability with checked suitability, distinction among simultaneity, sequence, and alternatives, shared needs, protection, transition, recovery, and a bounded conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4856,11 +4856,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.CRC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59976,
-            "end_line": 60176
+            "start_line": 60165,
+            "end_line": 60368
           },
           "compatibility": "Direct source solution at the specific address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4870,11 +4870,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DBR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60177,
-            "end_line": 60367
+            "start_line": 60369,
+            "end_line": 60559
           },
           "compatibility": "Recover actual reliance, check suitability of a subsequent result, affect only dependent use, prepare the actual next decision, and stop.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4884,11 +4884,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39.WI",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 88517,
-            "end_line": 88923
+            "start_line": 88777,
+            "end_line": 89183
           },
           "compatibility": "Discover material constraints and compare corrective measures with current practice by full costs and burden, actual implementation, and subsequent use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4898,11 +4898,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39.RP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 88924,
-            "end_line": 89121
+            "start_line": 89184,
+            "end_line": 89381
           },
           "compatibility": "Source operations or repertoire with exact status, claim-bearing fragment, relations, and use limitations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -4912,11 +4912,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Usefulness of a method variant under concrete conditions, current alternatives, learning, transition, and repeated-use burdens, bounded maintenance or stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5127,11 +5127,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.CRC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 59976,
-            "end_line": 60176
+            "start_line": 60165,
+            "end_line": 60368
           },
           "compatibility": "Finite comparison of S0/delta/S1 with protection and resource coordinates and interactions.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5141,11 +5141,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Useful reachable inquiry, continuation, or stopping against full costs and burden.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5155,11 +5155,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.1.CSD",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 3915,
-            "end_line": 4210
+            "start_line": 3907,
+            "end_line": 4202
           },
           "compatibility": "Search for consequence-bearing systems with actual or prospective status.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5169,11 +5169,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.DC",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 92272,
-            "end_line": 92522
+            "start_line": 92532,
+            "end_line": 92782
           },
           "compatibility": "Complete prospective directions from a contribution and current S0, materially different prerequisites, support configurations, and finite comparison.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5183,11 +5183,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Construct complete materially different ways to the same result with equal comparison conditions, unknowns, acceptance, authority, burden, and fixation for choice.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5197,11 +5197,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.40.JF",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 92523,
-            "end_line": 92734
+            "start_line": 92783,
+            "end_line": 92994
           },
           "compatibility": "Joint reachability with checked suitability, distinction among simultaneity, sequence, and alternatives, shared needs, protection, transition, recovery, and a bounded conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5211,11 +5211,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.32.MWA.PP",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 83023,
-            "end_line": 83682
+            "start_line": 83254,
+            "end_line": 83913
           },
           "compatibility": "Direct source solution at the specific address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5372,11 +5372,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DBR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60177,
-            "end_line": 60367
+            "start_line": 60369,
+            "end_line": 60559
           },
           "compatibility": "Recover actual reliance on grounds, establish suitability of a later result, affect only dependent use, prepare the actual next decision, and stop.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5386,11 +5386,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.27.TA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 70731,
-            "end_line": 71017
+            "start_line": 70955,
+            "end_line": 71241
           },
           "compatibility": "The direct named source Solution; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5400,11 +5400,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "The direct named source Solution; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5511,11 +5511,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Useful reachable inquiry, continuation, or stopping against full costs and burden.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5525,11 +5525,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Claim-linked evidence, source provenance, and reliance limit; does not independently establish the content of the domain conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5539,11 +5539,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.28",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 71018,
-            "end_line": 71803
+            "start_line": 71242,
+            "end_line": 72027
           },
           "compatibility": "Initial examination of a causal claim, threat checking, necessary components of grounds, and a bounded conclusion; does not replace historical discrimination or construction of domain evidence.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5553,11 +5553,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.38",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86914,
-            "end_line": 87132
+            "start_line": 87146,
+            "end_line": 87366
           },
           "compatibility": "Construct complete materially different ways to the same result with equal comparison conditions, unknowns, acceptance, authority, burden, and fixation for choice.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5697,11 +5697,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.1.MR",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 10259,
-            "end_line": 10477
+            "start_line": 10289,
+            "end_line": 10507
           },
           "compatibility": "Ordinary candidate recovery under A.3.1.MR:4.2–4.5 (original lines 9796–9833): traceable description, alternatives, and downgrading the result. If sufficient, separate empirical reconstruction is unnecessary; RMP.10 applies only to the remaining research gap.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5711,11 +5711,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.DUA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60368,
-            "end_line": 60628
+            "start_line": 60560,
+            "end_line": 60820
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5725,11 +5725,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5739,11 +5739,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "FPF.Reference:16.9.4",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 1893,
-            "end_line": 1910
+            "start_line": 1885,
+            "end_line": 1902
           },
           "compatibility": "The constructed example in FPF.Reference:16.9.4 (original lines 1859–1876) illustrates the boundary of ordinary recovery and transition to RMP.10 when information about tacit judgments and differing conditions is insufficient for the needed result. The number of cases and the control case belong to this example; they are not a general RES-RECOVERY requirement and do not establish its actual application.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5876,11 +5876,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.28",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 71018,
-            "end_line": 71803
+            "start_line": 71242,
+            "end_line": 72027
           },
           "compatibility": "For separately required causal use, apply C.28:4: name the question and actual evidence path, check threats, obtain only the necessary specialized components, and deliver a conclusion with supported and unsupported uses. Chronology or a diagnostic finding alone does not provide positive causal justification.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5890,11 +5890,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 27746,
-            "end_line": 28159
+            "start_line": 27811,
+            "end_line": 28224
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5904,11 +5904,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.27.TA",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 70731,
-            "end_line": 71017
+            "start_line": 70955,
+            "end_line": 71241
           },
           "compatibility": "Direct source Solution at the exact address; read necessary conditions in the supplied FPF original under this pattern; an author's reading log is unnecessary for execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -5918,11 +5918,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "FPF.Reference:16.9.3",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 1871,
-            "end_line": 1892
+            "start_line": 1863,
+            "end_line": 1884
           },
           "compatibility": "The constructed example in FPF.Reference:16.9.3 (original lines 1837–1856) separates observed differences, unsupported causal use, and a separate present-day decision. It illustrates the RES-HISTORY boundary; it is not historical evidence for the current project or independent causal justification.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6042,11 +6042,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.9",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 129727,
-            "end_line": 130364
+            "start_line": 130077,
+            "end_line": 130714
           },
           "compatibility": "Exact local meanings, independently checked correspondence, separate bounded use, losses, and reliance; not an implementation of identity or mapping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6056,11 +6056,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional search for affected uses, actual reliance, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6070,11 +6070,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation alternatives, presentation, losses, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6084,11 +6084,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by recipient contribution, full costs and burden; retention, reconsideration, replacement, branching, stopping, and transfer boundaries.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6098,11 +6098,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.0.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 126203,
-            "end_line": 126453
+            "start_line": 126541,
+            "end_line": 126791
           },
           "compatibility": "Local source meaning with an exact fragment; an optional durable cell only when used; not truth, access authority, or whole-source suitability.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6112,11 +6112,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.0.2",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 126454,
-            "end_line": 126697
+            "start_line": 126792,
+            "end_line": 127043
           },
           "compatibility": "Bounded synthesis, mapping, and unresolved inquiry during framework creation; not authority to merge data during execution.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6126,11 +6126,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "F.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 127037,
-            "end_line": 127520
+            "start_line": 127385,
+            "end_line": 127868
           },
           "compatibility": "Question-based source search and selection, checked answer-changing roles, exact editions, and access and coverage stops within the specified scope.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6140,11 +6140,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "B.5.FM",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 50570,
-            "end_line": 50829
+            "start_line": 50725,
+            "end_line": 50986
           },
           "compatibility": "Construct a first model useful for inference through participants, distinctions, relations, consequences, and challenge; domain prerequisites remain with domain owners.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6315,11 +6315,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation alternatives, presentation, losses, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6329,11 +6329,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by recipient contribution, full costs and burden; retention, reconsideration, replacement, branching, stopping, and transfer boundaries.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6343,11 +6343,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional search for affected uses, actual reliance, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6357,11 +6357,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.2.8",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 56935,
-            "end_line": 57192
+            "start_line": 57120,
+            "end_line": 57377
           },
           "compatibility": "Selected structural recovery depends on description, form, observer, correctness, preparation, help, access, and budget; quantity is not effort, usefulness, learning, or grounds about the world.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6371,11 +6371,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.3.2.DE",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 12234,
-            "end_line": 12420
+            "start_line": 12266,
+            "end_line": 12452
           },
           "compatibility": "An actionable method description or candidate description relative to use; inputs→operation→result→conditions, a small recipient-use check; not human learning or domain grounds.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6385,11 +6385,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.6.3.RT.OE",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 19940,
-            "end_line": 20252
+            "start_line": 19980,
+            "end_line": 20292
           },
           "compatibility": "Construct an expression for the selected operation: identity, grouping, references and conventions, execution, and repair; the domain operation and learning are supplied separately.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6532,11 +6532,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation candidates, disclosure, losses, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6546,11 +6546,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by recipient contribution and full burden; retention, reconsideration, replacement, branching, stopping, and prohibition of automatic transfer.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6560,11 +6560,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional discovery of affected use, actual reliance on grounds, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6681,11 +6681,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation candidates, disclosure, losses, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6695,11 +6695,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by recipient contribution and full burden; retention, reconsideration, replacement, branching, stopping, and prohibition of automatic transfer.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6709,11 +6709,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional discovery of affected use, actual reliance on grounds, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6844,11 +6844,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation alternatives, presentation, losses, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6858,11 +6858,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by recipient contribution, full costs and burden; retention, reconsideration, replacement, branching, stopping, and transfer boundaries.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6872,11 +6872,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional search for affected uses, actual reliance, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -6992,11 +6992,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation candidates, exposure, loss, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7006,11 +7006,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by accepted contribution and full burden; retention, reconsideration, replacement, branching, stopping, and nontransferability of the conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7020,11 +7020,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional search for affected uses, actual dependency, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7148,11 +7148,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation alternatives, presentation, losses, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7162,11 +7162,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by recipient contribution, full costs and burden; retention, reconsideration, replacement, branching, stopping, and transfer boundaries.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7176,11 +7176,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional search for affected uses, actual reliance, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7324,11 +7324,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           },
           "compatibility": "Recovery of sources from the needed result, backward and forward construction, and explicit joins; a sufficient direct domain Method may complete the use.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7338,11 +7338,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.43",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95310,
-            "end_line": 95843
+            "start_line": 95571,
+            "end_line": 96104
           },
           "compatibility": "Construction of whole management: actual initial state, informational distinctions, conditional continuations, whole comparison, feasible action over time, dependency-based return, and connection with development. The named MP profile supplies the domain implementation.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7352,11 +7352,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.37",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 86020,
-            "end_line": 86319
+            "start_line": 86256,
+            "end_line": 86555
           },
           "compatibility": "One recipient and action, independently governed representation candidates, exposure, loss, choice, and direct exit; not domain implementation operations.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7366,11 +7366,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.11.MV",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 60629,
-            "end_line": 60896
+            "start_line": 60821,
+            "end_line": 61088
           },
           "compatibility": "Comparison of implementable method variants by accepted contribution and full burden; retention, reconsideration, replacement, branching, stopping, and nontransferability of the conclusion.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7380,11 +7380,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "A.10.1",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           },
           "compatibility": "Claim-scale comparison, bounded bidirectional search for affected uses, actual dependency, return to the subject, and local stopping.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",
@@ -7394,11 +7394,11 @@
           "type": "locates_current_FPF_candidate",
           "path": "external-sources/fpf/FPF-Spec.md",
           "pattern": "C.39.WA:4.6",
-          "edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87841,
-            "end_line": 87860
+            "start_line": 88093,
+            "end_line": 88112
           },
           "compatibility": "For §7 independent review before release: a competent reviewer forms an expectation from the original task and subject grounds before examining the candidate and earlier conclusions. SW-01 defines the software risk trigger, component checks and release record.",
           "basis": "Current lookup candidate only. Read its conditions before adoption; this route does not requalify the unchanged baseline method. Exact former grounds are retained in historical_FPF_basis.",

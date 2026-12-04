@@ -1,6 +1,6 @@
 # Project MethodPack
 
-The active repertoire is the single pair `methods/METHOD_PACK.md` and `methods/index.yaml`. Its 37 descriptions and exact book come from Human's selected `iEWR-7.0.9-Eternal-Alpha.zip`, pack **base-v3.17**. The original book's iEWR title identifies its source; the environment remains EWR S3S4. Entries are in [task navigation](../navigation/task-entries.yaml), and the descriptions are listed in [the catalog](METHOD_CATALOG.md).
+The active repertoire is the single pair `methods/METHOD_PACK.md` and `methods/index.yaml`. Its 37 descriptions and exact book come from Human's selected `iEWR-7.0.9-Eternal-Alpha.zip`, pack **base-v3.17**. The original book's iEWR title identifies its source; the environment remains EWR S34. Entries are in [task navigation](../navigation/task-entries.yaml), and the descriptions are listed in [the catalog](METHOD_CATALOG.md).
 
 ## Description and source use
 

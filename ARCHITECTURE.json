@@ -21,11 +21,11 @@
           "id": "C.43:4.2",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95437,
-            "end_line": 95446
+            "start_line": 95698,
+            "end_line": 95707
           }
         },
         {
@@ -33,11 +33,11 @@
           "id": "F.1",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 127037,
-            "end_line": 127520
+            "start_line": 127385,
+            "end_line": 127868
           }
         }
       ],
@@ -63,11 +63,11 @@
           "id": "A.15.6",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32276,
-            "end_line": 32761
+            "start_line": 32347,
+            "end_line": 32832
           }
         },
         {
@@ -75,11 +75,11 @@
           "id": "C.43:4.1",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95359,
-            "end_line": 95436
+            "start_line": 95620,
+            "end_line": 95697
           }
         }
       ]
@@ -104,11 +104,11 @@
           "id": "C.39",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 87133,
-            "end_line": 87449
+            "start_line": 87367,
+            "end_line": 87683
           }
         }
       ]
@@ -132,11 +132,11 @@
           "id": "A.2.8.PER",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 8834,
-            "end_line": 9161
+            "start_line": 8843,
+            "end_line": 9180
           }
         },
         {
@@ -144,11 +144,11 @@
           "id": "A.21",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 41464,
-            "end_line": 41763
+            "start_line": 41535,
+            "end_line": 41834
           }
         },
         {
@@ -156,11 +156,11 @@
           "id": "C.43:4.5",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 95490,
-            "end_line": 95527
+            "start_line": 95751,
+            "end_line": 95788
           }
         }
       ]
@@ -184,11 +184,11 @@
           "id": "A.15.7",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 32762,
-            "end_line": 32998
+            "start_line": 32833,
+            "end_line": 33069
           }
         },
         {
@@ -196,11 +196,11 @@
           "id": "A.15.8.MS",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 33261,
-            "end_line": 33638
+            "start_line": 33332,
+            "end_line": 33709
           }
         }
       ]
@@ -224,11 +224,11 @@
           "id": "C.41.QC",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 94758,
-            "end_line": 94953
+            "start_line": 95019,
+            "end_line": 95214
           }
         },
         {
@@ -236,11 +236,11 @@
           "id": "A.21",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 41464,
-            "end_line": 41763
+            "start_line": 41535,
+            "end_line": 41834
           }
         },
         {
@@ -248,11 +248,11 @@
           "id": "A.10.1",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 28160,
-            "end_line": 28506
+            "start_line": 28225,
+            "end_line": 28571
           }
         }
       ],
@@ -277,11 +277,11 @@
           "id": "A.2.9",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 9162,
-            "end_line": 9575
+            "start_line": 9181,
+            "end_line": 9601
           }
         },
         {
@@ -289,11 +289,11 @@
           "id": "E.14",
           "path": "external-sources/fpf/FPF-Spec.md",
           "index": "navigation/fpf-index.yaml",
-          "source_edition": "25335ed69b71702b18d801f38f211e380a68fd45",
-          "source_sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
+          "source_edition": "86d0ecef4dd67d3a92fc560b358f856908f72501",
+          "source_sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
           "location": {
-            "start_line": 112420,
-            "end_line": 112877
+            "start_line": 112708,
+            "end_line": 113165
           }
         }
       ]
@@ -461,7 +461,7 @@
   "bearer": "One LLM + current ADE + sources and working memory",
   "not_required": "A sequential traversal of seven functions, seven agents, or an own universal runtime is not required.",
   "support_limits": "AGENTS prescriptions are declared; ADE properties are checked for the specific action.",
-  "version": "8.0.5",
+  "version": "8.0.6",
   "layers": {
     "universal_core": {
       "instructions": "AGENTS.md",
@@ -491,7 +491,7 @@
     {
       "id": "self_development",
       "entry": "docs/SELF_DEVELOPMENT.md",
-      "trigger": "Direct assignment to change EWR S3S4 itself",
+      "trigger": "Direct assignment to change EWR S34 itself",
       "result": "A checked environment change preserving the source basis, before/after, and limits",
       "participation": "S3 or S4 according to the assignment"
     },
@@ -564,7 +564,7 @@
     "local_environment_adapter": "IE-M004@v1.9",
     "specialist_returns": "ME18 ordinaryMR + RES-RECOVERY; ME19 C28 + RES-HISTORY; actual stronger mathematical/domain inputs remain conditional"
   },
-  "product_name": "EWR S3S4",
+  "product_name": "EWR S34",
   "research_stage": "Eternal Alpha",
   "methodpack_control": {
     "method": "IE-M003@v1.9",
@@ -584,7 +584,7 @@
     ]
   },
   "dependency_policy": {
-    "daily_EWR S3S4_and_MP": "No mandatory Python; sufficient actual ADE capabilities required; reuse suitable supplied helper",
+    "daily_EWR S34_and_MP": "No mandatory Python; sufficient actual ADE capabilities required; reuse suitable supplied helper",
     "FPF_edition_update": "Prepared coherent original+index with provenance/terms and sufficient verification; see docs/FPF_INDEX.md",
     "local_FPF_index_generation": "Supplied Python tool for preparation/maintenance; not daily runtime requirement"
   }

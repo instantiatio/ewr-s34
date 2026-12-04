@@ -1,4 +1,4 @@
-# EWR S3S4 self-development
+# EWR S34 self-development
 
 This mode starts with a direct Human instruction to change the environment itself: its behavior, instructions, architecture, or supporting tools. An ordinary phrase stating a clear result and scope is sufficient; no special formula or repeated general permission is required. Observing a defect does not itself authorize changing the environment. Improving a domain method within an already assigned task may remain within that task's scope.
 
@@ -6,7 +6,7 @@ S3 means joint thinking; S4 means delegated work; preserve the selected Human pa
 
 ## Source project and instance edition
 
-Start with [PACKAGE.json](../PACKAGE.json). The version field identifies the installed distribution version; repository.url is EWR S3S4's own source repository; source_edition identifies this build's exact immediate basis. For a local basis, retain the archive name and SHA-256; do not assume that the local copy corresponds to a Git commit. lineage.repository.public_baseline separately pins the public baseline of the predecessor line. It does not replace the installed build or its immediate basis. FPF properties and its source repository are recorded separately in external-sources/fpf/SOURCE.json.
+Start with [PACKAGE.json](../PACKAGE.json). The version field identifies the installed distribution version; repository.url is EWR S34's own source repository; source_edition identifies this build's exact immediate basis. For a local basis, retain the archive name and SHA-256; do not assume that the local copy corresponds to a Git commit. lineage.repository.public_baseline separately pins the public baseline of the predecessor line. It does not replace the installed build or its immediate basis. FPF properties and its source repository are recorded separately in external-sources/fpf/SOURCE.json.
 
 When instructed to compare the environment with upstream or update it:
 
@@ -21,11 +21,11 @@ Preserve exact source editions, method versions, and provenance independently of
 
 ## README and release information
 
-The first numeric component of the product version denotes an architectural change. Version 8.0.0 records the assembled EWR S3S4 architecture. Preserve the distinction between assigning a version and performing a new functional change; this rule does not define the other version components.
+The first numeric component of the product version denotes an architectural change. Version 8.0.0 records the assembled EWR S34 architecture. Preserve the distinction between assigning a version and performing a new functional change; this rule does not define the other version components.
 
-Use `EWR S3S4 <version> Eternal Alpha` as the release title. Name the archive `EWR-S3S4-<version>-Eternal-Alpha.zip` and its root directory `EWR-S3S4-<version>-Eternal-Alpha`. Preserve exact predecessor names in historical provenance and archives. Do not add release-name prefixes or suffixes without an assigned change.
+Use `EWR S34 <version> Eternal Alpha` as the release title. Name the archive `EWR-S34-<version>-Eternal-Alpha.zip` and its root directory `EWR-S34-<version>-Eternal-Alpha`. Preserve exact predecessor names in historical provenance and archives. Do not add release-name prefixes or suffixes without an assigned change.
 
-README contains the agreed EWR S3S4 description: purpose, project examples, getting started, methodological basis, transfer procedure, and links to detailed materials. A version change alone does not authorize rewriting this description, restructuring its sections, or making stylistic or substantive changes. Such edits require a separate Human request; a direct instruction to change README within agreed bounds is already sufficient, without repeated general approval of routine steps.
+README contains the agreed EWR S34 description: purpose, project examples, getting started, methodological basis, transfer procedure, and links to detailed materials. A version change alone does not authorize rewriting this description, restructuring its sections, or making stylistic or substantive changes. Such edits require a separate Human request; a direct instruction to change README within agreed bounds is already sufficient, without repeated general approval of routine steps.
 
 When preparing a new version without a separate README instruction:
 
@@ -38,11 +38,11 @@ The procedure for transferring an existing project's materials is in [README](..
 
 ## Technology stack and approval
 
-Any change to the working technology stack of EWR S3S4 or one of its modules requires prior explicit approval from the responsible EWR S3S4 developer. This covers adding, replacing, or removing an execution environment, dependency, storage system, working data format, or external service. Bringing a prototype or maintenance utility into the working stack also requires approval. State the proposed change, its purpose, and its effect on existing work and portability. Routine use of approved tools within the current assignment requires no separate approval.
+Any change to the working technology stack of EWR S34 or one of its modules requires prior explicit approval from the responsible EWR S34 developer. This covers adding, replacing, or removing an execution environment, dependency, storage system, working data format, or external service. Bringing a prototype or maintenance utility into the working stack also requires approval. State the proposed change, its purpose, and its effect on existing work and portability. Routine use of approved tools within the current assignment requires no separate approval.
 
 ### Current stack
 
-- **EWR S3S4.** An LLM agent works through the agent execution environment (ADE) available to the installation. The project holds its instructions, FPF source, and MethodPack text in Markdown, its architecture and package metadata in JSON, and its navigation and method indexes in YAML. [Architecture](../ARCHITECTURE.json)
+- **EWR S34.** An LLM agent works through the agent execution environment (ADE) available to the installation. The project holds its instructions, FPF source, and MethodPack text in Markdown, its architecture and package metadata in JSON, and its navigation and method indexes in YAML. [Architecture](../ARCHITECTURE.json)
 - **DEC and Memebase.** Memebase stores engrams as Markdown files with YAML front matter. `Index.yaml` supports navigation by working situation and structured lookup. The agent can rebuild it from engram metadata using ADE file operations. Only the optional `tools/memebase_index.py` helper requires Python 3.11 or later. [DEC procedure](DEC.md)
 - **Maintenance.** The supplied Python helper checks the current MethodPack pair. The [current-pair ADE/archive adapter](METHODPACK_CHECK.md#current-pair-profile) governs activation and recovery with one agreed writer and paused dependent readers. The supplied Python generator builds the FPF structural index during preparation. [MethodPack checks](METHODPACK_CHECK.md) · [FPF index](FPF_INDEX.md)
 
@@ -78,4 +78,4 @@ Creating and substantively developing a DPF is a separate Human mode under [DPF_
 
 If the change includes a new MethodPack pair, meet IE-M003 requirements through the [current-pair ADE/archive adapter](METHODPACK_CHECK.md#current-pair-profile): check the candidate before replacing current, preserve the previous state outside the clean package, and reconcile the result. Snapshot-folder instructions in the unchanged baseline description are replaced by that Human-authorized installation profile. MethodPack checking does not replace the criteria for the entire environment change.
 
-Changing the FPF edition is maintenance of the methodological basis: the main path is a prepared, coherent original-and-index pair with provenance, terms, and sufficient verification grounds under [FPF_INDEX.md](FPF_INDEX.md). It requires an instruction and preservation of previous dependent uses. Local generation with the supplied Python tool is a separate preparation operation; current EWR S3S4 work and MP development do not require it.
+Changing the FPF edition is maintenance of the methodological basis: the main path is a prepared, coherent original-and-index pair with provenance, terms, and sufficient verification grounds under [FPF_INDEX.md](FPF_INDEX.md). It requires an instruction and preservation of previous dependent uses. Local generation with the supplied Python tool is a separate preparation operation; current EWR S34 work and MP development do not require it.

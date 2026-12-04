@@ -1,6 +1,6 @@
 # Source reconciliation for MP base-v3.16
 
-This records work on the iEWR predecessor. EWR S3S4 retains its source lineage; current product and pack metadata are in [PACKAGE.json](../PACKAGE.json). The rename is checked separately in [STATUS](../STATUS.md).
+This records work on the iEWR predecessor. EWR S34 retains its source lineage; current product and pack metadata are in [PACKAGE.json](../PACKAGE.json). The rename is checked separately in [STATUS](../STATUS.md).
 
 This candidate continues published iEWR 7.0.5 / MP base-v3.15. The earlier route was author DPF → imported carrier → allocation between direct FPF and local applied operations → Russian MethodPack → revised Russian descriptions → English 7.0.5. It was analytical adaptation, not a sentence-for-sentence translation. This preparation compares the author predecessor with its carrier, the predecessor with the pinned current author source, and the resulting contributions with the English applied descriptions. Local improvements remain unless their grounds require correction.
 

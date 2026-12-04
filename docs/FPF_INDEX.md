@@ -18,7 +18,7 @@ A table-of-contents item does not prove that a complete method exists. Title, ty
 
 Current work uses the exact pair already supplied. Reading and applying it require neither running a generator nor Python. Changing the FPF edition is maintenance of the methodological basis under a direct instruction; a new link or file does not itself switch the effective basis.
 
-The main update path is to obtain a **prepared, coherent pair of the original FPF and its structural index**. It must include the exact edition and provenance (`SOURCE.json`), preserved licenses/terms, and sufficient verification grounds for that particular pair. These can be the preparing supplier's inventory and check result with exact bytes/hashes and check scope; a supplier's name or the claim “the index is ready” alone is insufficient. Format and paths must be compatible with the installed EWR S3S4. No new mandatory file or registry is introduced for this purpose.
+The main update path is to obtain a **prepared, coherent pair of the original FPF and its structural index**. It must include the exact edition and provenance (`SOURCE.json`), preserved licenses/terms, and sufficient verification grounds for that particular pair. These can be the preparing supplier's inventory and check result with exact bytes/hashes and check scope; a supplier's name or the claim “the index is ready” alone is insufficient. Format and paths must be compatible with the installed EWR S34. No new mandatory file or registry is introduced for this purpose.
 
 1. Preserve the previously used original, index, provenance, and necessary grounds, or verify their exact availability. Prepare the new pair separately from the effective one; do not edit the author's original text.
 2. With available ADE means, compare the actual bytes/SHA-256 of the original, SOURCE.json, and index against the received package's exact inventory. Check the index's edition, source hash, binding to SOURCE.json, format, and paths. Establish sufficient grounds for structural correctness for these source bytes. A matching source hash in the header does not itself prove that all entries/ranges are correct. If the grounds are unknown or there is incompatibility or a mismatch, hold activation of the new pair; the old suitable pair remains available.
@@ -29,7 +29,7 @@ If the prepared pair and grounds are sufficient, **local generation is unnecessa
 
 ## Local preparation and checking when Python is available
 
-The supplied generator is a ready tool for package preparation/maintenance. It requires Python; this distribution implements no alternative generator. Its presence does not make Python mandatory for EWR S3S4 work or MP updates.
+The supplied generator is a ready tool for package preparation/maintenance. It requires Python; this distribution implements no alternative generator. Its presence does not make Python mandatory for EWR S34 work or MP updates.
 
 From the installed project root:
 
@@ -50,10 +50,10 @@ Example using ordinary ADE tools:
 
 ```sh
 rg -n 'id: "C.43:4.2"' navigation/fpf-index.yaml
-sed -n '95437,95446p' external-sources/fpf/FPF-Spec.md
+sed -n '95698,95707p' external-sources/fpf/FPF-Spec.md
 ```
 
-The example numbers refer to the supplied edition `25335ed69b71702b18d801f38f211e380a68fd45`; for another edition, take the range from its index.
+The example numbers refer to the supplied edition `86d0ecef4dd67d3a92fc560b358f856908f72501`; for another edition, take the range from its index.
 
 ## Current and historical editions
 

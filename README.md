@@ -1,10 +1,10 @@
-# EWR S3S4 8.0.5 Eternal Alpha
+# EWR S34 8.0.6 Eternal Alpha
 
-**EWR S3S4 is an engineering environment for people and AI working together.**
+**EWR S34 is an engineering environment for people and AI working together.**
 
-EWR S3S4 continues the development of iEWR under a new name, retaining its functionality. All further development takes place within this single project. External memory through Memebase and DEC can be connected as needed.
+EWR S34 continues the development of iEWR while retaining its functionality. All further development takes place within this single project. External memory through Memebase and DEC can be connected as needed.
 
-In **S3**, the person and AI think together; in **S4**, AI carries out delegated work within agreed bounds. DEC and the external memory help preserve useful experience and apply it to later tasks.
+S34 combines S3 and S4. In **S3**, the person and AI think together; in **S4**, AI carries out delegated work within agreed bounds. DEC and the external memory help preserve useful experience and apply it to later tasks.
 
 You specify the result you need, why it matters, and the bounds within which the agent acts independently. The agent helps shape the work, select methods, carry out the assignment, and check the result. You can assign it, for example:
 
@@ -28,7 +28,7 @@ The agent checks the index and available entries, configures DEC and verifies ac
 
 ## Getting started
 
-1. Extract the archive and open the `EWR-S3S4-8.0.5-Eternal-Alpha` directory in an agent environment that can read and modify files and perform the actions your task requires.
+1. Extract the archive and open the `EWR-S34-8.0.6-Eternal-Alpha` directory in an agent environment that can read and modify files and perform the actions your task requires.
 2. Have the agent read [AGENTS.md](AGENTS.md) if the environment does not load it automatically.
 3. Describe the task, required result, and material constraints. Put materials in `project/source/` or point to an existing working context.
 4. Results are saved in `project/artifacts/`; materials for handoff and continuation between people and agents are saved in `project/handoff/`.
@@ -39,11 +39,11 @@ For example: “Study the materials in project/source/, propose a solution, and 
 
 ## Ask the environment itself
 
-Ask an agent working in EWR S3S4 about its capabilities and design. For example:
+Ask an agent working in EWR S34 about its capabilities and design. For example:
 
 - “List the methods in the MethodPack and briefly explain what each is for.”
 - “How can I transfer an old project here while preserving its materials and unfinished work?”
-- “How is EWR S3S4 organized, and how are its seven functions connected?”
+- “How is EWR S34 organized, and how are its seven functions connected?”
 - “How do I connect external memory and use experience from previous work?”
 - “Which actions can you perform here, and which require additional tools or access?”
 
@@ -76,9 +76,9 @@ When instructed, the agent can [develop the environment itself](docs/SELF_DEVELO
 
 ## Project and lineage
 
-[EWR S3S4 repository](https://github.com/instantiatio/ewr-s3s4). [Release changes](RELEASE_NOTES.md) describes this local edition; [STATUS](STATUS.md) states what has been checked.
+[EWR S34 repository](https://github.com/instantiatio/ewr-s34). [Release changes](RELEASE_NOTES.md) describes this local edition; [STATUS](STATUS.md) states what has been checked.
 
-EWR S3S4 develops [iEWR](https://github.com/instantiatio/iEWR). The [iEWR 7.0.9 release](https://github.com/instantiatio/iEWR/releases/tag/7.0.9) belongs to its development lineage. Exact predecessor and source editions are recorded in [PACKAGE.json](PACKAGE.json) and [ORIGINS.json](ORIGINS.json). Historical records retain their original names and conditions.
+EWR S34 develops [iEWR](https://github.com/instantiatio/iEWR). The [iEWR 7.0.9 release](https://github.com/instantiatio/iEWR/releases/tag/7.0.9) belongs to its development lineage. Exact predecessor and source editions are recorded in [PACKAGE.json](PACKAGE.json) and [ORIGINS.json](ORIGINS.json). Historical records retain their original names and conditions.
 
 ## Authorship and terms
 
@@ -86,4 +86,4 @@ Copyright (c) 2026 Instantiatio EWR contributors
 
 The environment's own parts are distributed under the [MIT License](LICENSE). Independent sources retain their own terms: [applied-method authorship](docs/METHOD_SOURCE_NOTICES.md), [exact sources and editions](ORIGINS.json).
 
-FPF — [Anatoly Levenchuk](https://ailev.ru/). [Author's FPF repository](https://github.com/ailev/FPF). The [exact edition and provenance](external-sources/fpf/SOURCE.json), [CC BY 4.0](external-sources/fpf/LICENSE), and [third-party material terms](external-sources/fpf/LICENSING.md) are preserved. Distribution does not imply endorsement of EWR S3S4 by FPF's author.
+FPF — [Anatoly Levenchuk](https://ailev.ru/). [Author's FPF repository](https://github.com/ailev/FPF). The [exact edition and provenance](external-sources/fpf/SOURCE.json), [CC BY 4.0](external-sources/fpf/LICENSE), and [third-party material terms](external-sources/fpf/LICENSING.md) are preserved. Distribution does not imply endorsement of EWR S34 by FPF's author.

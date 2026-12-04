@@ -1,9 +1,9 @@
 {
-  "product": "EWR S3S4 8.0.5 Eternal Alpha",
+  "product": "EWR S34 8.0.6 Eternal Alpha",
   "FPF": {
     "record": "external-sources/fpf/SOURCE.json",
-    "sha256": "c9bbeb7f133d5d889b8ebc81c4e081bd82b419fb94af9fa869a3d68b8c1e64f8",
-    "commit": "25335ed69b71702b18d801f38f211e380a68fd45"
+    "sha256": "8952c87c196e357f87012462effe6efc1b91c6a9789a9f35126fd2d6b914511b",
+    "commit": "86d0ecef4dd67d3a92fc560b358f856908f72501"
   },
   "MethodPack": {
     "edition": "base-v3.17",

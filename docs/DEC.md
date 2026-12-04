@@ -2,9 +2,9 @@
 
 > What from our experience can help us now and in the future?
 
-DEC helps EWR S3S4 reuse joint experience and propose what to remember. The working agent performs DEC using Markdown and available file operations. [ARCHITECTURE.json](../ARCHITECTURE.json) holds the connection settings in `work_support.DEC`. If DEC is disabled, memory is unavailable, or no entry fits, CF and DMG continue from their other grounds. For an explicit memory request, report the relevant limitation.
+DEC helps EWR S34 reuse joint experience and propose what to remember. The working agent performs DEC using Markdown and available file operations. [ARCHITECTURE.json](../ARCHITECTURE.json) holds the connection settings in `work_support.DEC`. If DEC is disabled, memory is unavailable, or no entry fits, CF and DMG continue from their other grounds. For an explicit memory request, report the relevant limitation.
 
-Memebase is the working engram store. Memebase and DEC form the current EWR S3S4 memory architecture.
+Memebase is the working engram store. Memebase and DEC form the current EWR S34 memory architecture.
 
 The earlier Associative Field architecture and its associated mechanisms are historical research. Its trial results apply to the versions and conditions tested.
 

@@ -1,11 +1,11 @@
 # Historical iEWR ConOps address
 
-The current concept of operations is [EWR S3S4 ConOps](EWR_CONOPS.md). This compatibility address preserves links from earlier project records and memory entries. It is not a separate current specification.
+The current concept of operations is [EWR S34 ConOps](EWR_CONOPS.md). This compatibility address preserves links from earlier project records and memory entries. It is not a separate current specification.
 
 ## Historical section addresses
 
 <a id="iewr-concept-of-operations"></a>
-[Open EWR S3S4 Concept of Operations](EWR_CONOPS.md#ewr-s3s4-concept-of-operations).
+[Open EWR S34 Concept of Operations](EWR_CONOPS.md#ewr-s34-concept-of-operations).
 
 <a id="user-and-use-situations"></a>
 [Open User and use situations](EWR_CONOPS.md#user-and-use-situations).
