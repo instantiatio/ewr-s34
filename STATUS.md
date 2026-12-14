@@ -1,6 +1,16 @@
-# EWR S34 8.0.7 Eternal Alpha status
+# EWR S34 8.0.8 Eternal Alpha status
 
 [PACKAGE.json](PACKAGE.json) records the exact source edition and repository for EWR S34. [README](README.md) describes use and memory connection.
+
+## 8.0.8 — Continuation across chats
+
+The local acceptance scope covers recovering a missing deliverable, changes to conditions, a multi-step assignment and checking an uncertain effect in a simulator. Compare what a new reader can actually complete with what the earlier assignment required. The explicit S3 rule is carried forward from the working instance. See [release notes](RELEASE_NOTES.md).
+
+In three first-output trials, fresh readers produced the missing draft or host note in their replies. Two trials repeated the same print task. Updated conditions were present before the first revision in all three cases. One reader used a changed delivery constraint to correct a supplier choice before either outdated document had been revised. In a separate six-output case, a reader identified the outstanding work and calculated the fourth item from a snapshot after the third. After a simulated lost response another reader confirmed the one booking by its original identifier. No real service was involved.
+
+These were local, memory-disconnected copies with separate writers and readers from one model family. Readers were asked to work in their replies without changing files. The checks concern the instruction text tested, not a separate effect of ConOps. The release notes, this scope and the inventory were finalized after those trials. The observed reduction in support file changes relative to the more prescriptive alternative does not establish lower overall cost.
+
+Any essential facts lost before they were recorded may be unrecoverable. Recovery requires access to the relevant project materials. These checks do not establish universal reliability, cost savings, production readiness or publication.
 
 ## 8.0.7 — Reviewing outcomes in DEC
 

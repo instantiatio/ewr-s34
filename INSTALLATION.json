@@ -1,17 +1,17 @@
 {
   "kind": "clean_EWR_S34_distribution",
-  "version": "8.0.7",
+  "version": "8.0.8",
   "research_stage": "Eternal Alpha",
   "product_name": "EWR S34",
-  "display_name": "EWR S34 8.0.7 Eternal Alpha",
-  "distribution_root": "EWR-S34-8.0.7-Eternal-Alpha",
+  "display_name": "EWR S34 8.0.8 Eternal Alpha",
+  "distribution_root": "EWR-S34-8.0.8-Eternal-Alpha",
   "current_pack": "base-v3.17",
   "active_method_descriptions": 37,
   "project_application_history": "empty",
   "scope": "Exact clean-distribution files. Project directories are empty; working history and intermediate candidates are separate. Inventory does not qualify methods or authority.",
   "inventory_self_reference": "INSTALLATION.json does not hash itself. SHA-256 of the complete ZIP, including this inventory, is in the separate .zip.sha256 file.",
   "published": true,
-  "previous_inventory_sha256": "2ad59f9e1153a56f4e981fc88df3a2ed476462fb00585aabe79b924408deb3c8",
+  "previous_inventory_sha256": "9ec6c8eb64e496d57d85fd7f6716b6e1c1d4fa6d8e517fd5cf4f97b01438d3c4",
   "runtime_exclusions": [
     "project/**",
     "methods/.activation/**",
@@ -19,12 +19,12 @@
   ],
   "files": {
     "AGENTS.md": {
-      "bytes": 16196,
-      "sha256": "46b3b8df7520141940a3e58fde27a993d352ad0833ec6c8274679f5134616ee9"
+      "bytes": 17122,
+      "sha256": "29eb99e988129e3ef1b250bbcd2049bbd8833232697f998c6ff36e4c83e41694"
     },
     "ARCHITECTURE.json": {
       "bytes": 26630,
-      "sha256": "c8ef93f164ebc54141b913b4c17821c4fd9ed954f03b77c4cc0fea4003e39cef"
+      "sha256": "3dc26de8ac69ac667daefd8ee6ccaa6f3e4d14b3f04f15e1f247e8b8d775263b"
     },
     "LICENSE": {
       "bytes": 1086,
@@ -32,23 +32,23 @@
     },
     "ORIGINS.json": {
       "bytes": 44785,
-      "sha256": "093cad7e4427a73f56987d5baeff40b26c6e5c4f4ef9591f148775f61c11a796"
+      "sha256": "8fa069109d66f1e9708280de5a497b39001e2382b9bd37051ca123672f39bfa0"
     },
     "PACKAGE.json": {
-      "bytes": 8332,
-      "sha256": "50755be3232ad551c2246555c60203dd92fecfa7f12d6ae519baa90decaaa83d"
+      "bytes": 9053,
+      "sha256": "be1e9183bb8301a62612b3c87927267c10c7886849f02e6f6864bb843e9cc70e"
     },
     "README.md": {
       "bytes": 7446,
-      "sha256": "b46bf94e89c04dc022a93c9414215d7a4b68c97c2f5fc2ab16c659a28a64e4e3"
+      "sha256": "ee4b283a81afddbd60b6cabbc06105fdafaffd796f39f5c7b4ab89a7ed2639c3"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 12393,
-      "sha256": "e87e2f2b423f503813f3fd1c8a495196e5dc7a36e8678737c2a0a7ee99fec3ef"
+      "bytes": 13387,
+      "sha256": "f79cc9baa45e22cd7bf488c769fda5e2f2f1d8fa9018336bf1c730131eddac2f"
     },
     "STATUS.md": {
-      "bytes": 14090,
-      "sha256": "8e7e7066897e0c5383b085551906fee7b7b3ce643b87d90d379414d117399fd7"
+      "bytes": 15811,
+      "sha256": "46cb6c4433a72b61e32418c1125b618b0712e922e4c3e643b2c70002b18b6be1"
     },
     "docs/BASE_METHODS.md": {
       "bytes": 907,
@@ -63,8 +63,8 @@
       "sha256": "cae9fb231840243a7b700501e26e0b81d3b413627f66500dcf330b0795236cc5"
     },
     "docs/EWR_CONOPS.md": {
-      "bytes": 28364,
-      "sha256": "9c87611548d299e55be2aaaaa81a8200c8320fa8aafe850bb164b13eb1481e36"
+      "bytes": 28998,
+      "sha256": "156f66f23470ab94b412844af2e2c723251cd07ff825ecef05518c21ea668b65"
     },
     "docs/Engram template.md": {
       "bytes": 2140,
@@ -72,7 +72,7 @@
     },
     "docs/FILES.md": {
       "bytes": 2631,
-      "sha256": "ef9e34863dd1bd621678ea86070573dde3b5fb1148c464af66744674b77e9eb6"
+      "sha256": "e94ef18d9f6519986b6d810677f7b38e25d5360aaca8c0084caf8cacae9331d1"
     },
     "docs/FPF_COMPATIBILITY.md": {
       "bytes": 3435,
@@ -108,7 +108,7 @@
     },
     "docs/MINI_CONOPS.md": {
       "bytes": 10392,
-      "sha256": "0922794179308db6ed8b2e4e1990356cc5235c408aa95c7ba67392606caafb98"
+      "sha256": "e5a8fc9598b2b0911925645fdb1cbe0d7ed11cb34e0fce8801f32191cea7832a"
     },
     "docs/PORTABILITY.md": {
       "bytes": 1846,
@@ -194,10 +194,10 @@
   },
   "version_update": {
     "date": "2026-12-14",
-    "from": "8.0.6",
-    "to": "8.0.7",
+    "from": "8.0.7",
+    "to": "8.0.8",
     "major_rule": "The first numeric component denotes an architectural change.",
-    "scope": "Review the outcome of a joint decision when considering what to remember in DEC."
+    "scope": "Preserve essential requirements and decisions before acting, recover progress from verified work and reconcile gaps. Include the local explicit S3 behavior."
   },
   "methodpack_profile": {
     "baseline": "base-v3.17",

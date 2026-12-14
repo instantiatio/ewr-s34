@@ -1,4 +1,4 @@
-# EWR S34 8.0.7 Eternal Alpha files
+# EWR S34 8.0.8 Eternal Alpha files
 
 [INSTALLATION.json](../INSTALLATION.json) inventories the exact clean package. Working project data and development history are separate. The clean installation has empty project directories and external memory disconnected.
 

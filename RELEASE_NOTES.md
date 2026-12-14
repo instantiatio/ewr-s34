@@ -1,6 +1,14 @@
-# EWR S34 8.0.7 Eternal Alpha
+# EWR S34 8.0.8 Eternal Alpha
 
 See [README](README.md) for the purpose of EWR S34, S3/S4 participation and optional external memory.
+
+## 8.0.8 — Continue work across chats
+
+Before acting on an assignment or a change, keep essential requirements and decisions that would otherwise disappear with the chat. Use verifiable results to establish progress. When resuming, compare what is required with actual results and effects. Correct material gaps and discrepancies in the continuation records in use. No new log, service or Git operation is required.
+
+This edition also includes the local explicit S3 rule. An explicit invitation to think together gives the agent creative initiative within Human's boundaries for the current chat. Implementation requires a clear assignment. See [ConOps](docs/EWR_CONOPS.md) and [verification limits](STATUS.md).
+
+In local trials, readers without chat history supplied the outstanding document in three of three partial assignments. They also resumed a six-output calculation and checked one simulated booking after a lost response. The samples are small. Total cost savings remain unproven.
 
 ## 8.0.7 — Learn from the outcome of a decision
 

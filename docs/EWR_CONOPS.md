@@ -5,7 +5,7 @@
 | Document information | Value |
 |---|---|
 | Basis | [Source edition and provenance](../PACKAGE.json) |
-| Document edition | EWR S34 8.0.7 Eternal Alpha, 14.12.2026 |
+| Document edition | EWR S34 8.0.8 Eternal Alpha, 14.12.2026 |
 | Status | Research concept. See [STATUS.md](../STATUS.md) for this edition’s verification scope. |
 | Related descriptions | [Architecture](../ARCHITECTURE.json), [file inventory](../INSTALLATION.json), [source build status and limits](../STATUS.md) |
 
@@ -120,6 +120,8 @@ DEC provides no additional action authority or background monitoring service. It
 
 **S3 is joint thinking.** The agent explores the question and prepares grounds while preserving the selected human participation. **S4 is delegated work.** The agent independently makes necessary ordinary decisions within the agreed scope. S4 does not prohibit human participation or automatically expand the mandate.
 
+**Explicit S3** invites the agent to contribute creative ideas even before the person has a goal in mind. Either partner can lead. The person sets the boundaries and decides whether to proceed. For example, “How could we build it?” continues the discussion. “Build the agreed prototype” delegates that work in S4. The invitation lasts across topics in the same chat until the person returns to ordinary interaction or enters S4. A new chat starts with ordinary behavior, independent of the DEC proposal mode.
+
 A **Human Gate** is needed for a significant undelegated decision: changing a goal, choosing a tradeoff, expanding authority, or permitting an effect. An agreed choice is reused. A conditional answer is preserved together with the presented subject, edition, and condition. Until the necessary decision exists, the dependent part is withheld while independent authorized work continues.
 
 Authority, performer capability, technical access, and evidence of quality are different grounds. Before a significant action, check whether the mandate covers the specific performer, action, resource, scope, and current conditions. For deferred execution, account for permission revocation, time limit, and subject changes. Publication, deployment, and access to external systems remain within direct assignments.
@@ -155,7 +157,7 @@ Project materials have stable roles: `project/source/` holds direct inputs, `pro
 
 Handoff to the next performer requires the current assignment, significant decisions, exact basis used, obtained results, known and unknown effects, open question, and continuation conditions. An existing sufficient recording system is reused. A mandatory universal log, scheduler, or document set is not required.
 
-On resumption, use `project/handoff/CURRENT.json` when present to recover the current state and decisions under the current assignment. The project method-use log, when available, helps recover which methods were applied, the relevant inputs and conditions, and the results and evidence.
+On resumption, recover the current assignment and compare it with actual results and effects to determine what remains to be done. Use `project/handoff/CURRENT.json` when present to recover the current state and decisions under the current assignment. The project method-use log, when available, helps recover which methods were applied, the relevant inputs and conditions, and the results and evidence.
 
 ## Example of work on an existing system
 
