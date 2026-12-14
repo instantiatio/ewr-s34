@@ -1,6 +1,12 @@
-# EWR S34 8.0.6 Eternal Alpha status
+# EWR S34 8.0.7 Eternal Alpha status
 
 [PACKAGE.json](PACKAGE.json) records the exact source edition and repository for EWR S34. [README](README.md) describes use and memory connection.
+
+## 8.0.7 — Reviewing outcomes in DEC
+
+We reviewed the instruction against two constructed cases. In S3, two reports showed different participation trends. The comparison depended on knowing who counted in each rate. In S4, a delivery receipt alone left open whether the recipient could use the result. The review also covered a later outcome, passive mode and an explicit request to save a lesson.
+
+This was an author walkthrough. How often an agent notices an outcome unaided and whether the lesson improves a later decision remain unmeasured. The MethodPack, FPF edition and memory format are unchanged.
 
 ## 8.0.6 — FPF edition and verification scope
 

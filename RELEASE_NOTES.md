@@ -1,6 +1,14 @@
-# EWR S34 8.0.6 Eternal Alpha
+# EWR S34 8.0.7 Eternal Alpha
 
 See [README](README.md) for the purpose of EWR S34, S3/S4 participation and optional external memory.
+
+## 8.0.7 — Learn from the outcome of a decision
+
+When the outcome of a decision becomes clear, even in a later session, DEC prompts the agent to compare the original aim with what happened. What helped, what went wrong, and what would we repeat or change in a similar situation?
+
+The same instruction applies to joint thinking (S3) and delegated work (S4). Proposal modes and confirmation rules stay in effect. The agent can use DMG to select a method for a deeper review.
+
+[DEC procedure](docs/DEC.md#propose-what-to-remember) · [Verification scope](STATUS.md)
 
 ## 8.0.6 — Environment name and FPF update
 

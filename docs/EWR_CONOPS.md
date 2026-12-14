@@ -5,7 +5,7 @@
 | Document information | Value |
 |---|---|
 | Basis | [Source edition and provenance](../PACKAGE.json) |
-| Document edition | EWR S34 8.0.6 Eternal Alpha, 04.12.2026 |
+| Document edition | EWR S34 8.0.7 Eternal Alpha, 14.12.2026 |
 | Status | Research concept. See [STATUS.md](../STATUS.md) for this edition’s verification scope. |
 | Related descriptions | [Architecture](../ARCHITECTURE.json), [file inventory](../INSTALLATION.json), [source build status and limits](../STATUS.md) |
 

@@ -1,12 +1,12 @@
 {
   "id": "EWR-S34",
   "name": "EWR S34",
-  "version": "8.0.6",
+  "version": "8.0.7",
   "research_stage": "Eternal Alpha",
-  "display_name": "EWR S34 8.0.6 Eternal Alpha",
-  "status": "release_candidate",
-  "public_release": false,
-  "publication_authorized": false,
+  "display_name": "EWR S34 8.0.7 Eternal Alpha",
+  "status": "published",
+  "public_release": true,
+  "publication_authorized": true,
   "entry": "AGENTS.md",
   "readme": "README.md",
   "architecture": "ARCHITECTURE.json",
@@ -18,7 +18,7 @@
   "FPF": "external-sources/fpf/SOURCE.json",
   "methodpack_control": "tools/methodpack.py",
   "inventory": "INSTALLATION.json",
-  "change_scope": "Update the FPF source, structural index and current method routes.",
+  "change_scope": "Review the outcome of a joint decision when considering what to remember in DEC.",
   "project_application_history": "empty",
   "DMG": "Dynamic Method Generation is an internal mechanism/function, not the product name",
   "repository": {
@@ -29,10 +29,10 @@
   },
   "source_edition": {
     "kind": "published_archive",
-    "version": "8.0.5",
-    "archive_name": "EWR-S3S4-8.0.5-Eternal-Alpha.zip",
-    "archive_sha256": "834b89404bf361f8dcc9c25b16c028b1df7ea4447841fd71549dce93fd664b63",
-    "repository_commit": "696ff1eb79b378b08e298332b1b47f7901c6274c",
+    "version": "8.0.6",
+    "archive_name": "EWR-S34-8.0.6-Eternal-Alpha.zip",
+    "archive_sha256": "f3bce9f7fa841116e6a85b64056942936d6850bca527a06cd03e04101de4d31b",
+    "repository_commit": "f98c0efb50ae39493bcecef73bd2776672bd7bdf",
     "role": "Published clean distribution used as the immediate source for this edition."
   },
   "portability_assessment": "docs/PORTABILITY.md",
@@ -47,11 +47,11 @@
     "daily_EWR_S34_and_MP": "No mandatory Python; sufficient actual ADE capabilities required; reuse suitable supplied helper",
     "Memebase_index": "Optional Python 3.11+ standard-library helper; ADE file operations remain sufficient for DEC."
   },
-  "distribution_root": "EWR-S34-8.0.6-Eternal-Alpha",
+  "distribution_root": "EWR-S34-8.0.7-Eternal-Alpha",
   "release": {
-    "visibility": "private",
-    "published": false,
-    "tag": null,
+    "visibility": "public",
+    "published": true,
+    "tag": "8.0.7",
     "prerelease": false
   },
   "language_policy": {
@@ -140,6 +140,14 @@
       "archive_name": "EWR-S3S4-8.0.4-Eternal-Alpha.zip",
       "archive_sha256": "84d075238afc596573553a1a670b7a7b31bcc0d3ab1ac8bc59330d5418acefa0",
       "role": "Exact clean 8.0.4 archive used to prepare this distribution."
+    },
+    "basis_of_8_0_6": {
+      "kind": "published_archive",
+      "version": "8.0.5",
+      "archive_name": "EWR-S3S4-8.0.5-Eternal-Alpha.zip",
+      "archive_sha256": "834b89404bf361f8dcc9c25b16c028b1df7ea4447841fd71549dce93fd664b63",
+      "repository_commit": "696ff1eb79b378b08e298332b1b47f7901c6274c",
+      "role": "Published clean distribution used as the immediate source for this edition."
     }
   },
   "versioning": {
