@@ -25,9 +25,14 @@ The earlier Associative Field architecture is part of the research history. Its 
 
 The task workflows introduced in version 8.0.1 are experimental.
 
+## Connecting an older memory
+
+Give the agent the directory and ask to connect it. The agent checks the format and the installations that share it. A supported migration preserves the original and verifies a converted copy before switching. Keep the backup private. Incomplete history or incompatible clients require resolution before switching.
+
 ## What Memebase stores
 
 - `Engrams/` holds Markdown engrams with YAML metadata.
+- `Usage.jsonl` holds shared event history. Keep it with the memory in all transfers and backups. If present, keep the immutable `Usage.legacy.json` alongside it. It verifies the imported prefix and preserves last-use dates that cannot be attributed to individual events.
 - `Attachments/` holds copies of source files attached by explicit request.
 - `Index.yaml` connects DEC to the base and contains paths and cues for finding engrams by situation, ID, kind, or date range. Each entry copies the complete YAML metadata and adds the path to the original Markdown file.
 
@@ -39,7 +44,11 @@ Start with the current question and refine it as the decision changes. Open an e
 
 The **Related engrams** section explains when another record may help with the current question. The DEC procedure for the connected EWR S34 installation governs searches and writes. Its address is in `work_support.DEC.procedure` in `ARCHITECTURE.json`.
 
-Among equally applicable engrams, prefer the most recently used, using the capture date for a new record. Break ties by higher use count and then by ID. Update the last-use date and count when you adopt the engram as a basis for work, following the DEC procedure.
+For one working question the agent collects the IDs of engrams it retrieved, applied or presented in chat. Sharing a title or a link alone counts as presenting the engram, even without reading the full note. A private index hit counts for nothing. An unsent draft stays pending. The agent records one nonempty event in `Usage.jsonl` without changing the notes or index.
+
+When notes apply equally, DEC prefers the most recent prior application or presentation across projects, using the capture day when neither has been recorded. Break ties by more qualifying events, then by ID. Applying and presenting the same engram in one event counts once. Retrieval alone and historical four-field events do not affect this order. A presentation does not establish that you opened or used the engram.
+
+Before the first six-field write, check the connected DEC instructions, all writers and any dashboard on a copy. Older readers may reject the new records. Follow DEC for locking, retries, recovery and date fallback.
 
 ## Importance
 

@@ -1,6 +1,12 @@
-# EWR S34 8.0.8 Eternal Alpha status
+# EWR S34 8.0.9 Eternal Alpha status
 
 [PACKAGE.json](PACKAGE.json) records the exact source edition and repository for EWR S34. [README](README.md) describes use and memory connection.
+
+## 8.0.9 — Memebase connection and usage
+
+Local checks used Python 3.11+ standard-library helpers on a POSIX host. A pre-ledger archive copy contained 205 engrams, 200 events and 484 event–engram pairs. Conversion preserved the pairs, recorded last-use dates, remaining metadata and Markdown bodies. Reconnection did not repeat the import. Isolated cases exercised older index counters, a flat schema 2 projection, current and mixed ledgers, overlap, missing and corrupt data, incompatible or unknown client declarations, interrupted switching and recovery with a later write.
+
+The helper cannot discover all external clients or reconstruct missing event IDs. The agent must establish compatibility and exclusive maintenance. Custom catalogues and ambiguous ratings need separate review. Test results do not establish remote filesystem coordination, power-loss durability, performance at other scales or publication. Earlier sections refer to their respective editions.
 
 ## 8.0.8 — Continuation across chats
 

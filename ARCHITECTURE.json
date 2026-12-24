@@ -455,13 +455,15 @@
       ],
       "procedure": "docs/DEC.md",
       "structured_index": "docs/DEC.md#tasks-events-and-the-structured-index",
-      "field_index": null
+      "field_index": null,
+      "usage_procedure": "docs/DEC.md#count-actual-use",
+      "usage_project": null
     }
   },
   "bearer": "One LLM + current ADE + sources and working memory",
   "not_required": "A sequential traversal of seven functions, seven agents, or an own universal runtime is not required.",
   "support_limits": "AGENTS prescriptions are declared; ADE properties are checked for the specific action.",
-  "version": "8.0.8",
+  "version": "8.0.9",
   "layers": {
     "universal_core": {
       "instructions": "AGENTS.md",

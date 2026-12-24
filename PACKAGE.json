@@ -1,9 +1,9 @@
 {
   "id": "EWR-S34",
   "name": "EWR S34",
-  "version": "8.0.8",
+  "version": "8.0.9",
   "research_stage": "Eternal Alpha",
-  "display_name": "EWR S34 8.0.8 Eternal Alpha",
+  "display_name": "EWR S34 8.0.9 Eternal Alpha",
   "status": "published",
   "public_release": true,
   "publication_authorized": true,
@@ -18,7 +18,7 @@
   "FPF": "external-sources/fpf/SOURCE.json",
   "methodpack_control": "tools/methodpack.py",
   "inventory": "INSTALLATION.json",
-  "change_scope": "Preserve essential requirements and decisions before acting, recover progress from verified work and reconcile gaps. Include the local explicit S3 behavior.",
+  "change_scope": "Automatic Memebase format detection, verified legacy migration and shared accounting with separate retrieval, application and presentation.",
   "project_application_history": "empty",
   "DMG": "Dynamic Method Generation is an internal mechanism/function, not the product name",
   "repository": {
@@ -29,11 +29,11 @@
   },
   "source_edition": {
     "kind": "published_archive",
-    "version": "8.0.7",
-    "archive_name": "EWR-S34-8.0.7-Eternal-Alpha.zip",
-    "archive_sha256": "d4527abcbeb5cdbbbdbf4db3a1fd1f36ae50e080ad2ee3856dac9dc611341791",
-    "repository_commit": "4a6d674b5a92c6a368f2305c7a32a0870a9c4230",
-    "role": "Published clean base. The local S3 changes listed under local_inputs were applied before the continuation change."
+    "version": "8.0.8",
+    "archive_name": "EWR-S34-8.0.8-Eternal-Alpha.zip",
+    "archive_sha256": "f58493d0d45c516eecc77b0cef14bf7b502111ae8d97ad4f6bf3e0452ca8ce6b",
+    "role": "Published 8.0.8 clean distribution verified against the tagged repository and GitHub release asset.",
+    "repository_commit": "d6cd08fd463c0c48572f972e0a5aeec6ece72543"
   },
   "portability_assessment": "docs/PORTABILITY.md",
   "methodpack_update_method": "IE-M003@v1.9",
@@ -45,13 +45,14 @@
     "FPF_edition_update": "Prepared coherent original+index with provenance/terms and sufficient verification; see docs/FPF_INDEX.md",
     "local_FPF_index_generation": "Supplied Python tool for preparation/maintenance; not daily runtime requirement",
     "daily_EWR_S34_and_MP": "No mandatory Python; sufficient actual ADE capabilities required; reuse suitable supplied helper",
-    "Memebase_index": "Optional Python 3.11+ standard-library helper; ADE file operations remain sufficient for DEC."
+    "Memebase_index": "Optional Python 3.11+ standard-library helper; ADE file operations remain sufficient for DEC.",
+    "Memebase_connection": "Optional Python 3.11+ standard library on local POSIX with exclusive maintenance. Equivalent ADE procedure in docs/DEC.md."
   },
-  "distribution_root": "EWR-S34-8.0.8-Eternal-Alpha",
+  "distribution_root": "EWR-S34-8.0.9-Eternal-Alpha",
   "release": {
     "visibility": "public",
     "published": true,
-    "tag": "8.0.8",
+    "tag": "8.0.9",
     "prerelease": false
   },
   "language_policy": {
@@ -156,6 +157,18 @@
       "archive_sha256": "f3bce9f7fa841116e6a85b64056942936d6850bca527a06cd03e04101de4d31b",
       "repository_commit": "f98c0efb50ae39493bcecef73bd2776672bd7bdf",
       "role": "Published clean distribution used as the immediate source for this edition."
+    },
+    "prior_8_0_8_basis": {
+      "kind": "published_archive",
+      "version": "8.0.7",
+      "archive_name": "EWR-S34-8.0.7-Eternal-Alpha.zip",
+      "archive_sha256": "d4527abcbeb5cdbbbdbf4db3a1fd1f36ae50e080ad2ee3856dac9dc611341791",
+      "repository_commit": "4a6d674b5a92c6a368f2305c7a32a0870a9c4230",
+      "role": "Published clean base. The local S3 changes listed under local_inputs were applied before the continuation change."
+    },
+    "prior_8_0_8_local_inputs": {
+      "AGENTS.md": "489c99c5de43699ebca0cef9e72761cc407635e7104049a05f741498c9958433",
+      "docs/EWR_CONOPS.md": "ee06309a88a8b08663d668b7111e07e38beb2ab6155050c73927c1ae8f04fefc"
     }
   },
   "versioning": {
@@ -173,9 +186,5 @@
     "archive_name": "EWR-S3S4-8.0.0-Eternal-Alpha.zip",
     "archive_sha256": "d032117b78513f7028b3139393c6d2cddaf5023b17b775d3678f6518f36e20ab",
     "role": "Exact earlier 8.0.0 archive, preserved separately from the refreshed distribution."
-  },
-  "local_inputs": {
-    "AGENTS.md": "489c99c5de43699ebca0cef9e72761cc407635e7104049a05f741498c9958433",
-    "docs/EWR_CONOPS.md": "ee06309a88a8b08663d668b7111e07e38beb2ab6155050c73927c1ae8f04fefc"
   }
 }

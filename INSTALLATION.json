@@ -1,17 +1,17 @@
 {
   "kind": "clean_EWR_S34_distribution",
-  "version": "8.0.8",
+  "version": "8.0.9",
   "research_stage": "Eternal Alpha",
   "product_name": "EWR S34",
-  "display_name": "EWR S34 8.0.8 Eternal Alpha",
-  "distribution_root": "EWR-S34-8.0.8-Eternal-Alpha",
+  "display_name": "EWR S34 8.0.9 Eternal Alpha",
+  "distribution_root": "EWR-S34-8.0.9-Eternal-Alpha",
   "current_pack": "base-v3.17",
   "active_method_descriptions": 37,
   "project_application_history": "empty",
   "scope": "Exact clean-distribution files. Project directories are empty; working history and intermediate candidates are separate. Inventory does not qualify methods or authority.",
   "inventory_self_reference": "INSTALLATION.json does not hash itself. SHA-256 of the complete ZIP, including this inventory, is in the separate .zip.sha256 file.",
   "published": true,
-  "previous_inventory_sha256": "9ec6c8eb64e496d57d85fd7f6716b6e1c1d4fa6d8e517fd5cf4f97b01438d3c4",
+  "previous_inventory_sha256": "2b0e33a2a5bc50e81a5987bc8502e7f6c29d89e5493d0ea841a14b4c3f5ed70a",
   "runtime_exclusions": [
     "project/**",
     "methods/.activation/**",
@@ -19,12 +19,12 @@
   ],
   "files": {
     "AGENTS.md": {
-      "bytes": 17122,
-      "sha256": "29eb99e988129e3ef1b250bbcd2049bbd8833232697f998c6ff36e4c83e41694"
+      "bytes": 17890,
+      "sha256": "d89ffc68d9ef4e30a9e0088ba6812c49565a4e7776b32eb2c9646813b88d164f"
     },
     "ARCHITECTURE.json": {
-      "bytes": 26630,
-      "sha256": "3dc26de8ac69ac667daefd8ee6ccaa6f3e4d14b3f04f15e1f247e8b8d775263b"
+      "bytes": 26716,
+      "sha256": "778bccf0fed2a0e999469ded0f645350706c81c0685f8b2446c4607811520c8b"
     },
     "LICENSE": {
       "bytes": 1086,
@@ -32,47 +32,47 @@
     },
     "ORIGINS.json": {
       "bytes": 44785,
-      "sha256": "8fa069109d66f1e9708280de5a497b39001e2382b9bd37051ca123672f39bfa0"
+      "sha256": "3741e91520fb7c036f4696aea2b81821e93bf22554e13f2583902de7212cd979"
     },
     "PACKAGE.json": {
-      "bytes": 9053,
-      "sha256": "be1e9183bb8301a62612b3c87927267c10c7886849f02e6f6864bb843e9cc70e"
+      "bytes": 9640,
+      "sha256": "9db815eb3ae8007d135034180a40d3b774465d851f688cdea876493c9c0f329f"
     },
     "README.md": {
-      "bytes": 7446,
-      "sha256": "ee4b283a81afddbd60b6cabbc06105fdafaffd796f39f5c7b4ab89a7ed2639c3"
+      "bytes": 7560,
+      "sha256": "bcc1fb1bfe03c3b7975b92c8242e83b2ee7496a9118a25ebcc4de2e12efa16cc"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 13387,
-      "sha256": "f79cc9baa45e22cd7bf488c769fda5e2f2f1d8fa9018336bf1c730131eddac2f"
+      "bytes": 14243,
+      "sha256": "272bb66fe15a227fe0522a70f6bad63ce60b9f3241274fe013a8c40ac2d89712"
     },
     "STATUS.md": {
-      "bytes": 15811,
-      "sha256": "46cb6c4433a72b61e32418c1125b618b0712e922e4c3e643b2c70002b18b6be1"
+      "bytes": 16786,
+      "sha256": "bae4dc37907242f10b8e75694f3bfd321968529210b5f204c902e7c9cd4dce40"
     },
     "docs/BASE_METHODS.md": {
       "bytes": 907,
       "sha256": "ce788c47b9e5d8a4c2109d6fb82b3a19f881a67c444f96e113bd01660d9c5094"
     },
     "docs/DEC.md": {
-      "bytes": 46972,
-      "sha256": "e9f987be133a9a63a6d8b4ee18afa6752ae6af2d2c259a053aa1f670e182f884"
+      "bytes": 60469,
+      "sha256": "6cd21ca9fc577f4608b3bc9ea51eaee7f2815373e7397765266fae6dd52b7f15"
     },
     "docs/DPF_CREATION.md": {
       "bytes": 6118,
       "sha256": "cae9fb231840243a7b700501e26e0b81d3b413627f66500dcf330b0795236cc5"
     },
     "docs/EWR_CONOPS.md": {
-      "bytes": 28998,
-      "sha256": "156f66f23470ab94b412844af2e2c723251cd07ff825ecef05518c21ea668b65"
+      "bytes": 29279,
+      "sha256": "64e33e58a67b7af6e827177195732b7ebcffbf3a1026147af2894a3bc51db9d5"
     },
     "docs/Engram template.md": {
-      "bytes": 2140,
-      "sha256": "2d3baa7703b33c98d0d4ffdd07eeeca0c6f3072b77cf323ac10a257c2e19ce03"
+      "bytes": 2095,
+      "sha256": "5294669b9a3c77e6e5bd824f3d0374c8ab9638bf78ff45515a066bdc24b330d8"
     },
     "docs/FILES.md": {
-      "bytes": 2631,
-      "sha256": "e94ef18d9f6519986b6d810677f7b38e25d5360aaca8c0084caf8cacae9331d1"
+      "bytes": 2715,
+      "sha256": "068a2cc62d089824379529216832686176b697653da61c82b351852029142120"
     },
     "docs/FPF_COMPATIBILITY.md": {
       "bytes": 3435,
@@ -108,7 +108,7 @@
     },
     "docs/MINI_CONOPS.md": {
       "bytes": 10392,
-      "sha256": "e5a8fc9598b2b0911925645fdb1cbe0d7ed11cb34e0fce8801f32191cea7832a"
+      "sha256": "f371cd2d058389f028595050ab0fc1a3502eac6ce00fa6e09476bb2e7ef9670f"
     },
     "docs/PORTABILITY.md": {
       "bytes": 1846,
@@ -119,12 +119,12 @@
       "sha256": "316878ef6807a17deaabc77f8134ae1b8bf7d0be413ff16d88143e5a2f4a8f8a"
     },
     "docs/Readmemebase.md": {
-      "bytes": 7617,
-      "sha256": "83ac0b67acdfd648e10e70ccaf613e6c207df09f94e7c309e9a45b25c473fe84"
+      "bytes": 8980,
+      "sha256": "31a4d3e314dba3307004c4f9c10990102e8ed8cee6fca4d930feb856e1ee7876"
     },
     "docs/SELF_DEVELOPMENT.md": {
-      "bytes": 16125,
-      "sha256": "c2b73c3c08171010b55cd99cbb6cc01067bd4012d19ac972590423595595c707"
+      "bytes": 16525,
+      "sha256": "b15e58a38110ae04b09bfe20533e589dee83087ef4bb616ce07399dd8680548f"
     },
     "docs/SOURCE_RECONCILIATION.md": {
       "bytes": 6842,
@@ -170,9 +170,17 @@
       "bytes": 9505,
       "sha256": "f24e140a919d3cb5cb9d0284c4c84ff8a827644ecaaa2980323f94407bbf7af7"
     },
+    "tools/memebase_connect.py": {
+      "bytes": 21689,
+      "sha256": "89674758c1aa407f142c2e03054115d537f3bc4cde08d0361025f0cf4a8a7842"
+    },
     "tools/memebase_index.py": {
       "bytes": 20227,
       "sha256": "aeeebe3f2372687166060e0d071769165f6ce91b2d5b3a80fc3e08d4eebcc171"
+    },
+    "tools/memebase_usage.py": {
+      "bytes": 14565,
+      "sha256": "9d01a2059da5d5682cd493a4bb48011ddb75193fa56419b653468befd25c8afb"
     },
     "tools/methodpack.py": {
       "bytes": 33605,
@@ -193,11 +201,11 @@
     "scope": "Active product naming and README; historical source names, method bodies and functional rules retained."
   },
   "version_update": {
-    "date": "2026-12-14",
-    "from": "8.0.7",
-    "to": "8.0.8",
+    "date": "2026-12-24",
+    "from": "8.0.8",
+    "to": "8.0.9",
     "major_rule": "The first numeric component denotes an architectural change.",
-    "scope": "Preserve essential requirements and decisions before acting, recover progress from verified work and reconcile gaps. Include the local explicit S3 behavior."
+    "scope": "Automatic Memebase format detection, verified legacy migration and shared accounting with separate retrieval, application and presentation."
   },
   "methodpack_profile": {
     "baseline": "base-v3.17",

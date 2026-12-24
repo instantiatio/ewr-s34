@@ -12,10 +12,6 @@ navigation: [{"cue":"<when to recall the engram>","result":"<what the engram off
 applies_when: null # Conditions for using the engram.
 basis: null # Grounds, level of support, and limits of the claim.
 
-last_used: null
-use_count: 0
-use_events: []
-
 # null means unrated. neutral is an explicit personal rating.
 importance: null # very-important | important | neutral | not-important
 importance_assessed_on: null # Assessment date in YYYY-MM-DD.

@@ -1,6 +1,12 @@
-# EWR S34 8.0.8 Eternal Alpha
+# EWR S34 8.0.9 Eternal Alpha
 
 See [README](README.md) for the purpose of EWR S34, S3/S4 participation and optional external memory.
+
+## 8.0.9 — Connect older Memebases and share action history
+
+On a [connection request](docs/DEC.md#connect-memebase), EWR checks the format, reconciles older inline events and prepares supported migrations on a copy. It preserves the original memory and verifies the replacement. Incomplete evidence, unverified clients or conflicting data hold activation. Earlier Markdown catalogues require a separate guided transfer of navigation cues.
+
+Each working question now records retrieval, application and presentation separately in a shared ledger. A visible title or link counts as presentation. Among equally applicable engrams, prior application or presentation affects ordering once per event. Retrieval alone and historical counts do not. Existing projects and dashboards must be compatible before shared writes. See [verification limits](STATUS.md).
 
 ## 8.0.8 — Continue work across chats
 

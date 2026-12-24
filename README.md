@@ -1,4 +1,4 @@
-# EWR S34 8.0.8 Eternal Alpha
+# EWR S34 8.0.9 Eternal Alpha
 
 **EWR S34 is an engineering environment for people and AI working together.**
 
@@ -18,7 +18,7 @@ You specify the result you need, why it matters, and the bounds within which the
 
 **Memebase** is a separate Markdown directory containing engrams: decisions, findings, ideas and ways of working, with their sources and applicability conditions. It preserves selected experience across conversations.
 
-**DEC (Dynamic Engram Control)** helps the agent bring relevant experience into current work and recover what related entries support together. When the current proposal mode permits, it proposes useful new experience for future tasks. The agent checks applicability and keeps a concise project journal of consultations. New memory content is saved following your confirmation or direct request.
+**DEC (Dynamic Engram Control)** helps the agent bring relevant experience into current work and recover what related entries support together. When the current proposal mode permits, it proposes useful new experience for future tasks. The agent checks applicability, records retrievals, applications and presentations in a shared ledger, and uses prior applications and presentations to break ties between equally applicable engrams. New memory content is saved following your confirmation or direct request.
 
 A **clean installation starts with memory disconnected**. To connect an existing Memebase, give the agent its directory path and ask, for example:
 
@@ -28,7 +28,7 @@ The agent checks the index and available entries, configures DEC and verifies ac
 
 ## Getting started
 
-1. Extract the archive and open the `EWR-S34-8.0.8-Eternal-Alpha` directory in an agent environment that can read and modify files and perform the actions your task requires.
+1. Extract the archive and open the `EWR-S34-8.0.9-Eternal-Alpha` directory in an agent environment that can read and modify files and perform the actions your task requires.
 2. Have the agent read [AGENTS.md](AGENTS.md) if the environment does not load it automatically.
 3. Describe the task, required result, and material constraints. Put materials in `project/source/` or point to an existing working context.
 4. Results are saved in `project/artifacts/`; materials for handoff and continuation between people and agents are saved in `project/handoff/`.

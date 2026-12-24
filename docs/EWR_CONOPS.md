@@ -5,7 +5,7 @@
 | Document information | Value |
 |---|---|
 | Basis | [Source edition and provenance](../PACKAGE.json) |
-| Document edition | EWR S34 8.0.8 Eternal Alpha, 14.12.2026 |
+| Document edition | EWR S34 8.0.9 Eternal Alpha, 24.12.2026 |
 | Status | Research concept. See [STATUS.md](../STATUS.md) for this edition’s verification scope. |
 | Related descriptions | [Architecture](../ARCHITECTURE.json), [file inventory](../INSTALLATION.json), [source build status and limits](../STATUS.md) |
 
@@ -104,6 +104,8 @@ CF supplies grounds for SF. SF connects the necessary result to a DMG method and
 
 Memebase preserves selected experience from human–AI work across conversations. It records decisions, findings, ideas, and ways of working as engrams with the circumstances in which they help, their conditions of use, and their basis. The memory lives in a separate Markdown directory that can be connected to an EWR S34 installation.
 
+On a connection request the agent [identifies the format](DEC.md#connect-memebase) and migrates recognizable legacy history on a verified copy under exclusive maintenance. Ambiguous history and unverified shared clients hold the switch.
+
 The same directory can hold [shared tasks and events](DEC.md#tasks-events-and-the-structured-index). A connected agent can record or reschedule them and retrieve them by ID, kind, or date. The derived YAML index also carries the cues for finding relevant experience and provides the connection point.
 
 DEC (Dynamic Engram Control) supports CF and DMG when prior experience could affect understanding, a decision, or a choice of method. At a material work cue, the agent can initiate retrieval without a special Human recall command, check applicability and currentness, and use sufficient experience together with the task's other grounds. A routine tool call alone does not require another lookup.
@@ -112,7 +114,9 @@ When the working question needs connected experience, the agent opens a bounded 
 
 When joint work yields a result that could help in a specific future situation, DEC follows the current chat's [proposal initiative mode](DEC.md#proposal-initiative-modes). Neutral mode is the default in a new chat; active mode makes seeking reusable experience an explicit focus; passive mode suppresses unsolicited capture searches and proposals. Where initiative is permitted, DEC checks for an equivalent entry and proposes an engram through HI if it adds something useful. Human can confirm a proposal or directly request a write in any mode. EG checks the scope and available access, and WEC records and verifies the authorized change. CF retains the mode in context and WEC recovers it when continuing the same chat. Switching proposal mode does not change the memory connection or the use of existing experience. Acquisition considers the new contribution, its possible future use, conditions and source episode, including meaningful results in ordinary successful work. When the candidate affects existing experience, its addition, qualification or conflict is made visible in the ordinary proposal; no extra field or proposal on every turn is required. The [DEC procedure](DEC.md) supplies the operational rules.
 
-WEC maintains a project consultation journal at `project/artifacts/DEC_MEMORY_LOG.md`: the working question or cue, examined/adopted engrams, selection outcome and a known effect or unresolved result. A related-note traversal is one working event, retained through retries. Empty and rejected consultations are distinguishable from adoption; repeated context use and metadata maintenance are not additional consultations. Adoption also updates the note's usage metadata once. Routine authorized bookkeeping does not require confirmation of new memory content and cannot change engram bodies, status, ratings or the index. After interruption, WEC checks both journal and actual note events before completing missing effects.
+WEC [records one event per working question](DEC.md#count-actual-use) in the shared Memebase `Usage.jsonl`. Retrieval, reliance on an engram and presentation to Human are separate observations. A visible title or link can remind Human of prior work even without a fresh retrieval. A proposed message awaits delivery evidence. The agent can recover the same event after interruption. Accounting leaves engrams and the index unchanged. Keep significant outcomes in the work records that need them.
+
+Among equally applicable engrams, earlier application or presentation contributes once per event across projects. Retrieval by itself and the old four-field history carry no ranking weight. Personal importance remains under Human control. No benefit rating is required.
 
 DEC provides no additional action authority or background monitoring service. It preserves independent permitted work, timely Human decisions, and nonurgent proposals at a suitable pause. [STATUS](../STATUS.md) distinguishes the described behavior, bounded checks and observations from unestablished general efficacy.
 
