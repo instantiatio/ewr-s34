@@ -44,7 +44,7 @@ Start with the current question and refine it as the decision changes. Open an e
 
 The **Related engrams** section explains when another record may help with the current question. The DEC procedure for the connected EWR S34 installation governs searches and writes. Its address is in `work_support.DEC.procedure` in `ARCHITECTURE.json`.
 
-For one working question the agent collects the IDs of engrams it retrieved, applied or presented in chat. Sharing a title or a link alone counts as presenting the engram, even without reading the full note. A private index hit counts for nothing. An unsent draft stays pending. The agent records one nonempty event in `Usage.jsonl` without changing the notes or index.
+For one working question the agent records one nonempty event in `Usage.jsonl` immediately before sending the prepared answer. It counts retrieval, application and presentation separately. An engram is presented when the prepared answer includes its content, title or link, even from the index alone. Earlier user-facing updates count too. Internal matches and discarded drafts do not count as presentations. A late edit or delivery failure may leave a recorded presentation that never reached you. No receipt or follow-up is required. Accounting leaves notes and the index unchanged.
 
 When notes apply equally, DEC prefers the most recent prior application or presentation across projects, using the capture day when neither has been recorded. Break ties by more qualifying events, then by ID. Applying and presenting the same engram in one event counts once. Retrieval alone and historical four-field events do not affect this order. A presentation does not establish that you opened or used the engram.
 

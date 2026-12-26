@@ -1,6 +1,12 @@
-# EWR S34 8.0.9 Eternal Alpha status
+# EWR S34 8.1.0 Eternal Alpha status
 
 [PACKAGE.json](PACKAGE.json) records the exact source edition and repository for EWR S34. [README](README.md) describes use and memory connection.
+
+## 8.1.0 Direct accounting
+
+Local POSIX checks used temporary memories to exercise retrieval alone, a link without opening a note, overlapping application and presentation, retries, conflicting IDs, failed writes and concurrent callers. The 8.0.9 and 8.1.0 readers agreed on a mixed ledger. The connection check preserved existing records, upgraded the standard accounting paragraph and left unrelated text intact.
+
+These checks cover the helpers and the accounting procedure. They do not establish that every agent follows the instructions or that a prepared message arrived. Old project proposals require a one-time review. Locally edited handbook paragraphs may need manual alignment.
 
 ## 8.0.9 — Memebase connection and usage
 

@@ -1,9 +1,9 @@
 {
   "id": "EWR-S34",
   "name": "EWR S34",
-  "version": "8.0.9",
+  "version": "8.1.0",
   "research_stage": "Eternal Alpha",
-  "display_name": "EWR S34 8.0.9 Eternal Alpha",
+  "display_name": "EWR S34 8.1.0 Eternal Alpha",
   "status": "published",
   "public_release": true,
   "publication_authorized": true,
@@ -18,7 +18,7 @@
   "FPF": "external-sources/fpf/SOURCE.json",
   "methodpack_control": "tools/methodpack.py",
   "inventory": "INSTALLATION.json",
-  "change_scope": "Automatic Memebase format detection, verified legacy migration and shared accounting with separate retrieval, application and presentation.",
+  "change_scope": "Direct recording of engram retrieval, application and presentation before the final reply, with one-time upgrade guidance for earlier delivery proposals.",
   "project_application_history": "empty",
   "DMG": "Dynamic Method Generation is an internal mechanism/function, not the product name",
   "repository": {
@@ -29,11 +29,11 @@
   },
   "source_edition": {
     "kind": "published_archive",
-    "version": "8.0.8",
-    "archive_name": "EWR-S34-8.0.8-Eternal-Alpha.zip",
-    "archive_sha256": "f58493d0d45c516eecc77b0cef14bf7b502111ae8d97ad4f6bf3e0452ca8ce6b",
-    "role": "Published 8.0.8 clean distribution verified against the tagged repository and GitHub release asset.",
-    "repository_commit": "d6cd08fd463c0c48572f972e0a5aeec6ece72543"
+    "version": "8.0.9",
+    "archive_name": "EWR-S34-8.0.9-Eternal-Alpha.zip",
+    "archive_sha256": "bf21c9d8f8fe0b482cf648d188d47b96b58b2acbe319ac4b70b9b4c1db3b2462",
+    "repository_commit": "90897b7e160cd5bb3b8ecde1ef2d7e8a90da1bb1",
+    "role": "Published clean distribution verified against the 8.0.9 Git tag and release asset digest."
   },
   "portability_assessment": "docs/PORTABILITY.md",
   "methodpack_update_method": "IE-M003@v1.9",
@@ -48,11 +48,11 @@
     "Memebase_index": "Optional Python 3.11+ standard-library helper; ADE file operations remain sufficient for DEC.",
     "Memebase_connection": "Optional Python 3.11+ standard library on local POSIX with exclusive maintenance. Equivalent ADE procedure in docs/DEC.md."
   },
-  "distribution_root": "EWR-S34-8.0.9-Eternal-Alpha",
+  "distribution_root": "EWR-S34-8.1.0-Eternal-Alpha",
   "release": {
     "visibility": "public",
     "published": true,
-    "tag": "8.0.9",
+    "tag": "8.1.0",
     "prerelease": false
   },
   "language_policy": {
@@ -169,6 +169,14 @@
     "prior_8_0_8_local_inputs": {
       "AGENTS.md": "489c99c5de43699ebca0cef9e72761cc407635e7104049a05f741498c9958433",
       "docs/EWR_CONOPS.md": "ee06309a88a8b08663d668b7111e07e38beb2ab6155050c73927c1ae8f04fefc"
+    },
+    "basis_of_8_0_9": {
+      "kind": "published_archive",
+      "version": "8.0.8",
+      "archive_name": "EWR-S34-8.0.8-Eternal-Alpha.zip",
+      "archive_sha256": "f58493d0d45c516eecc77b0cef14bf7b502111ae8d97ad4f6bf3e0452ca8ce6b",
+      "role": "Published 8.0.8 clean distribution verified against the tagged repository and GitHub release asset.",
+      "repository_commit": "d6cd08fd463c0c48572f972e0a5aeec6ece72543"
     }
   },
   "versioning": {

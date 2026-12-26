@@ -159,7 +159,18 @@ def handbook(root):
     old = 'Among equally applicable engrams, prefer '
     legacy = old in text and 'Usage.jsonl' not in text
     if old not in text:
-        return False,None
+        # An earlier six-field guide needs just its presentation paragraph replaced.
+        lines = text.splitlines(keepends=True)
+        matches = [i for i, line in enumerate(lines)
+                   if digest(line.rstrip('\r\n').encode()) == DELIVERY_GUIDE]
+        if not matches:
+            return False, None
+        require(len(matches) == 1, 'Review duplicate accounting instructions')
+        pos = matches[0]
+        current = next(l for l in template.splitlines() if l.startswith('For one working question'))
+        ending = lines[pos][len(lines[pos].rstrip('\r\n')):]
+        lines[pos] = current + ending
+        return False, ''.join(lines).encode()
     start = template.index('For one working question')
     new = template[start:template.index('## Importance', start)].rstrip()
     # Update exact recognized lines only. Similar local instructions are not ours.
@@ -180,6 +191,7 @@ def handbook(root):
 
 
 # Recognized accounting paragraphs only. Preserve local language and unrelated guidance.
+DELIVERY_GUIDE = '857aab99254e2faec9c2ef9ff420c17032df9b7e5e8c841343bd33046db8a295'
 KNOWN_GUIDES = {
     '1f01b43e9b49c409a0bc785b3ed40237582c3fc2e84fd78bec2cef70c4e743b2',
     '2cd52b364b5ea43158c0607bbddb955a0280ea29a00151fc8dfff07e16cf46b2',
@@ -375,9 +387,6 @@ def connect(root, clients):
     if not swap and original==target:
         verify(root)
         return dict(status='already-connected',**info)
-    pending_events = pending.parent/'dec-pending'
-    require(not pending_events.is_symlink() and (not pending_events.exists() or not any(pending_events.iterdir())),
-            'Reconcile pending DEC events before changing connection')
     require(not swap or not (root/'.git').exists(),'Use a verified separate copy for a repository root')
     work = (root.parent if swap else pending.parent)/('.ewr-memebase-'+uuid.uuid4().hex)
     work.mkdir(mode=0o700)

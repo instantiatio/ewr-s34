@@ -258,68 +258,19 @@ def record(root, project, event, ids=(), timestamp=None, *, applied=(), presente
     return append(root, batch(project, event, ids, timestamp, applied=applied, presented=presented))
 
 
-def pending_path(project, event):
-    base = Path(__file__).resolve().parents[1] / "project" / "handoff" / "dec-pending"
-    if base.resolve() != base:
-        raise ValueError("Unexpected pending directory symlink")
-    name = hashlib.sha256(encode([identifier(project), identifier(event)])).hexdigest()
-    return base / (name + ".json")
-
-
-def stage(root, row):
-    """Keep the entire proposed event outside memory until delivery is verified."""
-    if row is None:
-        return None
-    validate(row)
-    if set(row) != CURRENT or not row["presented"]:
-        raise ValueError("Stage requires a proposed presentation")
-    path = pending_path(row["project"], row["event"])
-    path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
-    data = encode({"memory": str(root.resolve(strict=True)), "proposed": row})
-    with os.fdopen(os.open(path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600), "wb") as f:
-        f.write(data)
-        f.flush()
-        os.fsync(f.fileno())
-    if path.read_bytes() != data:
-        raise OSError("Uncertain pending write")
-    return path
-
-
-def confirm(root, project, event, delivered):
-    """Caller supplies IDs actually observed in chat, after checking the message."""
-    path = pending_path(project, event)
-    raw = regular(path).read_bytes()
-    item = parse(raw)
-    row = item["proposed"]
-    validate(row)
-    if (item["memory"] != str(root.resolve(strict=True)) or row["project"] != project
-            or row["event"] != event or set(row) != CURRENT or not row["presented"]):
-        raise ValueError("Pending batch does not match memory, project and event")
-    if set(delivered) != set(row["presented"]):
-        raise ValueError("Delivery differs. Reconcile all lists against the actual message")
-    changed = append(root, row)
-    # A lost response before cleanup is safe: the same event replays unchanged.
-    if regular(path).read_bytes() != raw:
-        raise ValueError("Pending record changed during confirmation")
-    path.unlink()
-    return changed
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     parser.add_argument("memebase", type=Path)
     commands = parser.add_subparsers(dest="action", required=True)
-    for name in ("record", "stage", "confirm"):
-        cmd = commands.add_parser(name, allow_abbrev=False)
-        cmd.add_argument("--project", required=True)
-        cmd.add_argument("--event", required=True)
-        if name == "confirm":
-            cmd.add_argument("--delivered", action="append", required=True, metavar="ID")
-        else:
-            cmd.add_argument("--timestamp")
-            cmd.add_argument("--applied", action="append", default=[], metavar="ID")
-            cmd.add_argument("--presented", action="append", default=[], metavar="ID")
-            cmd.add_argument("ids", nargs="*", help="freshly retrieved IDs")
+    cmd = commands.add_parser("record", allow_abbrev=False,
+                              help="write one complete event before sending the prepared reply")
+    cmd.add_argument("--project", required=True)
+    cmd.add_argument("--event", required=True)
+    cmd.add_argument("--timestamp")
+    cmd.add_argument("--applied", action="append", default=[], metavar="ID")
+    cmd.add_argument("--presented", action="append", default=[], metavar="ID",
+                     help="engram included in the prepared reply or earlier user-facing updates")
+    cmd.add_argument("ids", nargs="*", help="freshly retrieved IDs")
     commands.add_parser("check")
     commands.add_parser("stats").add_argument("ids", nargs="*")
     tie = commands.add_parser("rank", help="order a single equally applicable group")
@@ -329,15 +280,10 @@ def main():
     args = parser.parse_args()
     try:
         root = args.memebase.resolve(strict=True)
-        if args.action in ("record", "stage"):
-            row = batch(args.project, args.event, args.ids, args.timestamp,
-                        applied=args.applied, presented=args.presented)
-            if args.action == "stage":
-                print(stage(root, row) or "unchanged")
-                return
-            result = "recorded" if append(root, row) else "unchanged"
-        elif args.action == "confirm":
-            result = "recorded" if confirm(root, args.project, args.event, args.delivered) else "unchanged"
+        if args.action == "record":
+            changed = record(root, args.project, args.event, args.ids, args.timestamp,
+                             applied=args.applied, presented=args.presented)
+            result = "recorded" if changed else "unchanged"
         elif args.action == "rank":
             result = rank(root, args.ids, args.exclude_event, no_history=args.no_history)
         else:

@@ -1,17 +1,17 @@
 {
   "kind": "clean_EWR_S34_distribution",
-  "version": "8.0.9",
+  "version": "8.1.0",
   "research_stage": "Eternal Alpha",
   "product_name": "EWR S34",
-  "display_name": "EWR S34 8.0.9 Eternal Alpha",
-  "distribution_root": "EWR-S34-8.0.9-Eternal-Alpha",
+  "display_name": "EWR S34 8.1.0 Eternal Alpha",
+  "distribution_root": "EWR-S34-8.1.0-Eternal-Alpha",
   "current_pack": "base-v3.17",
   "active_method_descriptions": 37,
   "project_application_history": "empty",
   "scope": "Exact clean-distribution files. Project directories are empty; working history and intermediate candidates are separate. Inventory does not qualify methods or authority.",
   "inventory_self_reference": "INSTALLATION.json does not hash itself. SHA-256 of the complete ZIP, including this inventory, is in the separate .zip.sha256 file.",
   "published": true,
-  "previous_inventory_sha256": "2b0e33a2a5bc50e81a5987bc8502e7f6c29d89e5493d0ea841a14b4c3f5ed70a",
+  "previous_inventory_sha256": "da58952fa1ca8c2a9c3c38afe59bf19ab1c9329dc7f3a86f0d737bf835856192",
   "runtime_exclusions": [
     "project/**",
     "methods/.activation/**",
@@ -19,12 +19,12 @@
   ],
   "files": {
     "AGENTS.md": {
-      "bytes": 17890,
-      "sha256": "d89ffc68d9ef4e30a9e0088ba6812c49565a4e7776b32eb2c9646813b88d164f"
+      "bytes": 18019,
+      "sha256": "59ecf35db3eaf8bb26379ea214c0adb37123e4dfb9f08bc6945e57e7d336c207"
     },
     "ARCHITECTURE.json": {
       "bytes": 26716,
-      "sha256": "778bccf0fed2a0e999469ded0f645350706c81c0685f8b2446c4607811520c8b"
+      "sha256": "626919143c32c76f3590088be8c581ea296518e4f89c357523dbd0d91dd5db12"
     },
     "LICENSE": {
       "bytes": 1086,
@@ -32,39 +32,39 @@
     },
     "ORIGINS.json": {
       "bytes": 44785,
-      "sha256": "3741e91520fb7c036f4696aea2b81821e93bf22554e13f2583902de7212cd979"
+      "sha256": "e3a754ad3426cfad010967726712eddc81d9d728f0314d9924832762ea7adc4c"
     },
     "PACKAGE.json": {
-      "bytes": 9640,
-      "sha256": "9db815eb3ae8007d135034180a40d3b774465d851f688cdea876493c9c0f329f"
+      "bytes": 10072,
+      "sha256": "efd1aeab7e9fbf781cf54db99bd1bae3c0059167a6c6155ff9490acb14e9d858"
     },
     "README.md": {
       "bytes": 7560,
-      "sha256": "bcc1fb1bfe03c3b7975b92c8242e83b2ee7496a9118a25ebcc4de2e12efa16cc"
+      "sha256": "d24de0e44813a949a365ac5fa0530ec54d204e51ffa296a469d2c92be9be21b1"
     },
     "RELEASE_NOTES.md": {
-      "bytes": 14243,
-      "sha256": "272bb66fe15a227fe0522a70f6bad63ce60b9f3241274fe013a8c40ac2d89712"
+      "bytes": 15407,
+      "sha256": "bcd41bb560de20574a6e12855d37c3fd3268a485cd159affd688aed17e7b115e"
     },
     "STATUS.md": {
-      "bytes": 16786,
-      "sha256": "bae4dc37907242f10b8e75694f3bfd321968529210b5f204c902e7c9cd4dce40"
+      "bytes": 17475,
+      "sha256": "a0274a5bf6be078f6fd0954fb1d4dfe2e1a8082b46da105a3ce0cc348f9dc1ef"
     },
     "docs/BASE_METHODS.md": {
       "bytes": 907,
       "sha256": "ce788c47b9e5d8a4c2109d6fb82b3a19f881a67c444f96e113bd01660d9c5094"
     },
     "docs/DEC.md": {
-      "bytes": 60469,
-      "sha256": "6cd21ca9fc577f4608b3bc9ea51eaee7f2815373e7397765266fae6dd52b7f15"
+      "bytes": 60524,
+      "sha256": "455e25d4566a227edea012d2431526703e11d2080198919b06c75282a7c88886"
     },
     "docs/DPF_CREATION.md": {
       "bytes": 6118,
       "sha256": "cae9fb231840243a7b700501e26e0b81d3b413627f66500dcf330b0795236cc5"
     },
     "docs/EWR_CONOPS.md": {
-      "bytes": 29279,
-      "sha256": "64e33e58a67b7af6e827177195732b7ebcffbf3a1026147af2894a3bc51db9d5"
+      "bytes": 29431,
+      "sha256": "5292f7fc19140bb0f55f2daa06417262678f3627dce1d488f7d1df5fc9a85c52"
     },
     "docs/Engram template.md": {
       "bytes": 2095,
@@ -72,7 +72,7 @@
     },
     "docs/FILES.md": {
       "bytes": 2715,
-      "sha256": "068a2cc62d089824379529216832686176b697653da61c82b351852029142120"
+      "sha256": "ee97abbd381f1e2eab86739b46956e6d2afdedf3a3dceb5962a60b8b2da27dd5"
     },
     "docs/FPF_COMPATIBILITY.md": {
       "bytes": 3435,
@@ -108,7 +108,7 @@
     },
     "docs/MINI_CONOPS.md": {
       "bytes": 10392,
-      "sha256": "f371cd2d058389f028595050ab0fc1a3502eac6ce00fa6e09476bb2e7ef9670f"
+      "sha256": "2d279023c7ea3c30df1b41f9dcac6c5b8011a511b83d2c0e2448e8e9e6475b7e"
     },
     "docs/PORTABILITY.md": {
       "bytes": 1846,
@@ -119,8 +119,8 @@
       "sha256": "316878ef6807a17deaabc77f8134ae1b8bf7d0be413ff16d88143e5a2f4a8f8a"
     },
     "docs/Readmemebase.md": {
-      "bytes": 8980,
-      "sha256": "31a4d3e314dba3307004c4f9c10990102e8ed8cee6fca4d930feb856e1ee7876"
+      "bytes": 9195,
+      "sha256": "4e6f0317e5280c1c2b1371333df838664bcdabc5d13522dfe44b053e9f9b1925"
     },
     "docs/SELF_DEVELOPMENT.md": {
       "bytes": 16525,
@@ -171,16 +171,16 @@
       "sha256": "f24e140a919d3cb5cb9d0284c4c84ff8a827644ecaaa2980323f94407bbf7af7"
     },
     "tools/memebase_connect.py": {
-      "bytes": 21689,
-      "sha256": "89674758c1aa407f142c2e03054115d537f3bc4cde08d0361025f0cf4a8a7842"
+      "bytes": 22178,
+      "sha256": "31e3a8156b2f8f7123bb50be3bb8086c527957bd7060aed0188fc9c86017d039"
     },
     "tools/memebase_index.py": {
       "bytes": 20227,
       "sha256": "aeeebe3f2372687166060e0d071769165f6ce91b2d5b3a80fc3e08d4eebcc171"
     },
     "tools/memebase_usage.py": {
-      "bytes": 14565,
-      "sha256": "9d01a2059da5d5682cd493a4bb48011ddb75193fa56419b653468befd25c8afb"
+      "bytes": 12252,
+      "sha256": "98ed19609bc7b86658959b639dd47f276d35ed6af889b62f947ad04a8e0b7a41"
     },
     "tools/methodpack.py": {
       "bytes": 33605,
@@ -201,11 +201,11 @@
     "scope": "Active product naming and README; historical source names, method bodies and functional rules retained."
   },
   "version_update": {
-    "date": "2026-12-24",
-    "from": "8.0.8",
-    "to": "8.0.9",
+    "date": "2026-12-26",
+    "from": "8.0.9",
+    "to": "8.1.0",
     "major_rule": "The first numeric component denotes an architectural change.",
-    "scope": "Automatic Memebase format detection, verified legacy migration and shared accounting with separate retrieval, application and presentation."
+    "scope": "Direct recording of engram retrieval, application and presentation before the final reply, with one-time upgrade guidance for earlier delivery proposals."
   },
   "methodpack_profile": {
     "baseline": "base-v3.17",

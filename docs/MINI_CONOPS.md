@@ -1,6 +1,6 @@
 # EWR S34: Architecture and Mini ConOps
 
-*EWR S34 8.0.9 Eternal Alpha · 24 December 2026*
+*EWR S34 8.1.0 Eternal Alpha · 26 December 2026*
 
 <!-- Three conceptual pages; two explicit breaks for printing and export. -->
 

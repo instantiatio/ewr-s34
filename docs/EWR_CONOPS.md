@@ -5,7 +5,7 @@
 | Document information | Value |
 |---|---|
 | Basis | [Source edition and provenance](../PACKAGE.json) |
-| Document edition | EWR S34 8.0.9 Eternal Alpha, 24.12.2026 |
+| Document edition | EWR S34 8.1.0 Eternal Alpha, 26.12.2026 |
 | Status | Research concept. See [STATUS.md](../STATUS.md) for this edition’s verification scope. |
 | Related descriptions | [Architecture](../ARCHITECTURE.json), [file inventory](../INSTALLATION.json), [source build status and limits](../STATUS.md) |
 
@@ -114,7 +114,7 @@ When the working question needs connected experience, the agent opens a bounded 
 
 When joint work yields a result that could help in a specific future situation, DEC follows the current chat's [proposal initiative mode](DEC.md#proposal-initiative-modes). Neutral mode is the default in a new chat; active mode makes seeking reusable experience an explicit focus; passive mode suppresses unsolicited capture searches and proposals. Where initiative is permitted, DEC checks for an equivalent entry and proposes an engram through HI if it adds something useful. Human can confirm a proposal or directly request a write in any mode. EG checks the scope and available access, and WEC records and verifies the authorized change. CF retains the mode in context and WEC recovers it when continuing the same chat. Switching proposal mode does not change the memory connection or the use of existing experience. Acquisition considers the new contribution, its possible future use, conditions and source episode, including meaningful results in ordinary successful work. When the candidate affects existing experience, its addition, qualification or conflict is made visible in the ordinary proposal; no extra field or proposal on every turn is required. The [DEC procedure](DEC.md) supplies the operational rules.
 
-WEC [records one event per working question](DEC.md#count-actual-use) in the shared Memebase `Usage.jsonl`. Retrieval, reliance on an engram and presentation to Human are separate observations. A visible title or link can remind Human of prior work even without a fresh retrieval. A proposed message awaits delivery evidence. The agent can recover the same event after interruption. Accounting leaves engrams and the index unchanged. Keep significant outcomes in the work records that need them.
+WEC [records one event per working question](DEC.md#count-actual-use) in the shared Memebase `Usage.jsonl`. Immediately before sending the prepared final reply, the agent writes the distinct retrievals, applications and presentations together. Presentation covers content, a title or a link in that reply or earlier user-facing updates, even without a fresh retrieval. It measures selection for communication. Late edits or interruptions can affect delivery. Only a failed or uncertain write requires recovery under the same event ID. Accounting leaves engrams and the index unchanged. Keep significant outcomes in the work records that need them.
 
 Among equally applicable engrams, earlier application or presentation contributes once per event across projects. Retrieval by itself and the old four-field history carry no ranking weight. Personal importance remains under Human control. No benefit rating is required.
 

@@ -1,6 +1,16 @@
-# EWR S34 8.0.9 Eternal Alpha
+# EWR S34 8.1.0 Eternal Alpha
 
 See [README](README.md) for the purpose of EWR S34, S3/S4 participation and optional external memory.
+
+## 8.1.0 — Record engram use before sending the reply
+
+The agent [records one event](docs/DEC.md#count-actual-use) per working question with any activity. Retrieval, application and presentation remain separate. A title, link or excerpt in the prepared answer counts as a presentation, even if the note was never opened. Earlier user-facing updates count too. The last reply needs no follow-up. Late edits, cancellation or a delivery failure can leave an extra presentation in the statistics.
+
+The ledger format and ranking rules are unchanged. Application and presentation together still count once per engram and event when breaking an applicability tie. The command-line helper uses `record` directly. The old `stage` and `confirm` commands have been removed.
+
+**Upgrading from 8.0.9.** Before replacing the old installation, [review any outstanding proposals](docs/DEC.md#upgrading-from-809). They live in the old project, outside the shared ledger. Check customized handbooks and scripts for instructions that still require delivery confirmation.
+
+See [verification scope](STATUS.md#810-direct-accounting). The desktop dashboard is distributed separately.
 
 ## 8.0.9 — Connect older Memebases and share action history
 
